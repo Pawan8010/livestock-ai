@@ -1,0 +1,6 @@
+{
+  "name": "LivestockAI — AI Cattle & Buffalo Breed Detection",
+  "description": "AI-powered Indian cattle and buffalo breed identification, crossbreed analysis, herd tracking, and livestock husbandry clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

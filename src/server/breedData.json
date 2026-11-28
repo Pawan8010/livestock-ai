@@ -1,0 +1,6053 @@
+{
+  "class_names": [
+    "Buffalo_Banni",
+    "Buffalo_Bhadawari",
+    "Buffalo_Chilika",
+    "Buffalo_Jaffrabadi",
+    "Buffalo_Kalahandi",
+    "Buffalo_Manda",
+    "Buffalo_Marathwadi",
+    "Buffalo_Mehsana",
+    "Buffalo_Murrah",
+    "Buffalo_Nagpuri",
+    "Cattle_Alambadi",
+    "Cattle_Bachaur",
+    "Cattle_Badri",
+    "Cattle_Bargur",
+    "Cattle_Belahi",
+    "Cattle_Binjharpuri",
+    "Cattle_Dangi"
+  ],
+  "model_meta": {
+    "framework": "pytorch",
+    "arch": "mobilenet_v3_small",
+    "img_size": 160,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "resize_ratio": 1.14,
+    "num_classes": 17
+  },
+  "cattle": {
+    "Crossbreed": {
+      "milk_yield": "Varies by parent breeds and management",
+      "climate": "Depends on the cross; often selected for local adaptability",
+      "origin": "Mixed cattle lineage",
+      "feed": "Balanced green fodder, dry fodder, minerals, and concentrate based on milk yield",
+      "disease_risks": [
+        "Mastitis",
+        "FMD",
+        "Tick-borne disease",
+        "Heat stress"
+      ],
+      "best_for": "Combining local hardiness with improved milk productivity",
+      "avg_weight_kg": "varies",
+      "lactation_days": "varies"
+    },
+    "Gir": {
+      "milk_yield": "10-15 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Saurashtra, Gujarat",
+      "feed": "Green fodder, dry roughage, cottonseed cake",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "Brucellosis"
+      ],
+      "best_for": "Heat-tolerant milk production; widely used for crossbreeding",
+      "avg_weight_kg": 385,
+      "lactation_days": 300
+    },
+    "Red_Sindhi": {
+      "milk_yield": "6-10 litres/day",
+      "climate": "Very hot and dry",
+      "origin": "Sindh region; now across India",
+      "feed": "Dry fodder with minimal concentrate",
+      "disease_risks": [
+        "Tick fever",
+        "Theileriosis",
+        "FMD"
+      ],
+      "best_for": "Hardy dairy breed for harsh, low-input conditions",
+      "avg_weight_kg": 340,
+      "lactation_days": 270
+    },
+    "Sahiwal": {
+      "milk_yield": "8-12 litres/day",
+      "climate": "Hot and humid",
+      "origin": "Punjab region",
+      "feed": "Wheat straw, green fodder, mustard cake",
+      "disease_risks": [
+        "Tick fever",
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Best indigenous dairy breed; strong heat tolerance",
+      "avg_weight_kg": 450,
+      "lactation_days": 280
+    },
+    "Rathi": {
+      "milk_yield": "6-8 litres/day",
+      "climate": "Arid desert",
+      "origin": "Rajasthan",
+      "feed": "Desert grasses, guar, dry roughage",
+      "disease_risks": [
+        "Tick fever",
+        "FMD"
+      ],
+      "best_for": "Dairy in arid zones with scarce fodder",
+      "avg_weight_kg": 320,
+      "lactation_days": 280
+    },
+    "Tharparkar": {
+      "milk_yield": "7-10 litres/day",
+      "climate": "Arid, drought-prone",
+      "origin": "Thar desert, Rajasthan",
+      "feed": "Sparse grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; exceptional drought tolerance",
+      "avg_weight_kg": 400,
+      "lactation_days": 290
+    },
+    "Kankrej": {
+      "milk_yield": "5-8 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Kutch, Gujarat / Rajasthan",
+      "feed": "Green fodder, dry roughage, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; powerful draught animal with a fast gait",
+      "avg_weight_kg": 480,
+      "lactation_days": 290
+    },
+    "Hariana": {
+      "milk_yield": "4-7 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Dual purpose; draught work and household milk",
+      "avg_weight_kg": 430,
+      "lactation_days": 270
+    },
+    "Hansi": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Hansi, Hisar district, Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Local Hariana-type strain; dual purpose farm cattle",
+      "avg_weight_kg": 420,
+      "lactation_days": 265
+    },
+    "Hissar": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Hisar, Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Hariana-type strain selected around the Hisar farm herds",
+      "avg_weight_kg": 430,
+      "lactation_days": 270
+    },
+    "Ongole": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, humid coastal",
+      "origin": "Prakasam district, Andhra Pradesh",
+      "feed": "Paddy straw, green fodder, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Black quarter"
+      ],
+      "best_for": "Heavy draught and beef-type frame; heat and tick resistant",
+      "avg_weight_kg": 500,
+      "lactation_days": 280
+    },
+    "Krishna_Valley": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid black-soil tracts",
+      "origin": "Krishna river valley, Karnataka",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Heavy draught in deep black-cotton soil",
+      "avg_weight_kg": 500,
+      "lactation_days": 260
+    },
+    "Deoni": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Semi-arid Deccan plateau",
+      "origin": "Latur, Maharashtra",
+      "feed": "Sorghum stover, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; steady milk with good draught ability",
+      "avg_weight_kg": 410,
+      "lactation_days": 280
+    },
+    "Khillari": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, dry Deccan",
+      "origin": "Maharashtra / North Karnataka",
+      "feed": "Dry roughage, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast, powerful draught; low milk output",
+      "avg_weight_kg": 450,
+      "lactation_days": 240
+    },
+    "Hallikar": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Dry southern plateau",
+      "origin": "Tumkur / Mysore, Karnataka",
+      "feed": "Grazing, ragi straw, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Premier draught breed; foundation of Amrit Mahal",
+      "avg_weight_kg": 340,
+      "lactation_days": 240
+    },
+    "Amritmahal": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Dry southern plateau",
+      "origin": "Karnataka",
+      "feed": "Extensive grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast draught and cart work; very hardy",
+      "avg_weight_kg": 350,
+      "lactation_days": 210
+    },
+    "Kangayam": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Kongu region, Tamil Nadu",
+      "feed": "Kolukattai grass, dry fodder, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Strong draught; well suited to dry-land farming",
+      "avg_weight_kg": 400,
+      "lactation_days": 250
+    },
+    "Pulikulam": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Madurai / Sivaganga, Tamil Nadu",
+      "feed": "Free grazing on common land",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught and traditional jallikattu stock; reared in herds",
+      "avg_weight_kg": 300,
+      "lactation_days": 200
+    },
+    "Umblachery": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Humid coastal delta",
+      "origin": "Nagapattinam, Tamil Nadu",
+      "feed": "Paddy straw, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Wet-land ploughing in marshy paddy fields",
+      "avg_weight_kg": 300,
+      "lactation_days": 230
+    },
+    "Bargur": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hilly forest tracts",
+      "origin": "Bargur hills, Erode, Tamil Nadu",
+      "feed": "Forest grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Agile draught on hilly terrain; known for speed",
+      "avg_weight_kg": 300,
+      "lactation_days": 210
+    },
+    "Vechur": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, humid tropical",
+      "origin": "Kottayam, Kerala",
+      "feed": "Green fodder, kitchen residues, grazing",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Smallest cattle breed in the world; very low feed needs",
+      "avg_weight_kg": 130,
+      "lactation_days": 240
+    },
+    "Kasargod": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Kasaragod, Kerala",
+      "feed": "Grazing, green fodder, agricultural residues",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf backyard cattle; disease-resistant and low input",
+      "avg_weight_kg": 150,
+      "lactation_days": 220
+    },
+    "Malnad_Gidda": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Western Ghats, Karnataka",
+      "feed": "Forest grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf hill breed; thrives in high-rainfall forest country",
+      "avg_weight_kg": 120,
+      "lactation_days": 220
+    },
+    "Nagori": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Arid",
+      "origin": "Nagaur, Rajasthan",
+      "feed": "Dry fodder, guar, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast trotting draught bullocks",
+      "avg_weight_kg": 400,
+      "lactation_days": 230
+    },
+    "Nimari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nimar, Madhya Pradesh",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; sturdy draught with moderate milk",
+      "avg_weight_kg": 400,
+      "lactation_days": 260
+    },
+    "Dangi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Ahmednagar / Nashik, Maharashtra",
+      "feed": "Grazing, green fodder, dry roughage",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Draught in heavy-rainfall hill country; oily coat sheds water",
+      "avg_weight_kg": 350,
+      "lactation_days": 250
+    },
+    "Kenkatha": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Bundelkhand, UP / MP",
+      "feed": "Dry fodder, grazing on scrub",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small hardy draught for rocky Bundelkhand terrain",
+      "avg_weight_kg": 280,
+      "lactation_days": 220
+    },
+    "Kenwariya": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Bundelkhand, Madhya Pradesh",
+      "feed": "Scrub grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Compact grey draught cattle; close kin of the Kenkatha",
+      "avg_weight_kg": 290,
+      "lactation_days": 210
+    },
+    "Kherigarh": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Sub-humid plains",
+      "origin": "Kheri, Uttar Pradesh",
+      "feed": "Grazing, paddy and wheat straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Active light draught; largely grazed on forest margins",
+      "avg_weight_kg": 300,
+      "lactation_days": 210
+    },
+    "Alambadi": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Dry hilly forest",
+      "origin": "Dharmapuri, Tamil Nadu",
+      "feed": "Forest grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Hardy draught; a threatened breed with small numbers left",
+      "avg_weight_kg": 300,
+      "lactation_days": 200
+    },
+    "Poda_Thirupu": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nalgonda / Suryapet, Telangana",
+      "feed": "Grazing, paddy straw, concentrate",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; distinctive white-spotted red coat",
+      "avg_weight_kg": 340,
+      "lactation_days": 230
+    },
+    "Bhelahi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Bhelahi tract, Chhattisgarh",
+      "feed": "Scrub grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Hardy small draught cattle for smallholders",
+      "avg_weight_kg": 280,
+      "lactation_days": 200
+    },
+    "Ghumusari": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, humid",
+      "origin": "Ganjam, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small hardy draught cattle; white coat, compact frame",
+      "avg_weight_kg": 250,
+      "lactation_days": 210
+    },
+    "Ayrshire": {
+      "milk_yield": "18-25 litres/day",
+      "climate": "Temperate; needs shade and cooling in Indian summers",
+      "origin": "Ayrshire, Scotland",
+      "feed": "High-energy ration, green fodder, mineral mix",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "Heat stress"
+      ],
+      "best_for": "Exotic dairy breed; used in crossbreeding, not heat hardy",
+      "avg_weight_kg": 550,
+      "lactation_days": 305
+    },
+    "Gangatiri": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Sub-humid Gangetic plains",
+      "origin": "Eastern UP / Bihar",
+      "feed": "Paddy straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Dual purpose along the Ganga belt",
+      "avg_weight_kg": 350,
+      "lactation_days": 260
+    },
+    "Gaolao": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Wardha, Maharashtra / MP border",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast light draught for road and field work",
+      "avg_weight_kg": 340,
+      "lactation_days": 240
+    },
+    "Mewati": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Mewat, Haryana / Rajasthan",
+      "feed": "Green fodder, dry roughage, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; docile and good for heavy ploughing",
+      "avg_weight_kg": 420,
+      "lactation_days": 270
+    },
+    "Red_Kandhari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid Deccan",
+      "origin": "Nanded, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy draught; uniform deep-red coat",
+      "avg_weight_kg": 400,
+      "lactation_days": 250
+    },
+    "Punganur": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Chittoor, Andhra Pradesh",
+      "feed": "Minimal - very efficient converter of dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "One of the smallest dairy breeds; extremely low feed needs",
+      "avg_weight_kg": 130,
+      "lactation_days": 220
+    },
+    "Badri": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Uttarakhand hills",
+      "feed": "Hill grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle; milk noted for high fat",
+      "avg_weight_kg": 150,
+      "lactation_days": 220
+    },
+    "Siri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Cold Himalayan",
+      "origin": "Sikkim / Darjeeling hills",
+      "feed": "Hill grazing, fodder trees",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Draught and milk in steep mountain terrain",
+      "avg_weight_kg": 300,
+      "lactation_days": 230
+    },
+    "Ladakhi": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Cold high-altitude desert",
+      "origin": "Ladakh",
+      "feed": "Alfalfa, barley straw, limited grazing",
+      "disease_risks": [
+        "FMD",
+        "Respiratory infections"
+      ],
+      "best_for": "Survives extreme cold and thin air above 3000 m",
+      "avg_weight_kg": 200,
+      "lactation_days": 200
+    },
+    "Lakhimi": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, very humid",
+      "origin": "Assam",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Small hardy cattle for the humid Brahmaputra valley",
+      "avg_weight_kg": 160,
+      "lactation_days": 210
+    },
+    "Bachaur": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Sub-humid plains",
+      "origin": "Sitamarhi, Bihar",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught in the north Bihar plains",
+      "avg_weight_kg": 320,
+      "lactation_days": 220
+    },
+    "Belahi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid foothills",
+      "origin": "Haryana / Chandigarh Shivalik foothills",
+      "feed": "Grazing, green fodder, straw",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; migratory herds in the Shivalik belt",
+      "avg_weight_kg": 320,
+      "lactation_days": 240
+    },
+    "Binjharpuri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, humid coastal",
+      "origin": "Jajpur, Odisha",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught and household milk in coastal Odisha",
+      "avg_weight_kg": 300,
+      "lactation_days": 230
+    },
+    "Kosali": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Chhattisgarh plains",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small draught cattle for smallholder paddy farms",
+      "avg_weight_kg": 220,
+      "lactation_days": 210
+    },
+    "Malvi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Semi-arid plateau",
+      "origin": "Malwa, Madhya Pradesh",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy grey draught cattle for the Malwa plateau",
+      "avg_weight_kg": 400,
+      "lactation_days": 230
+    },
+    "Motu": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Hot, humid tribal uplands",
+      "origin": "Koraput, Odisha / AP border",
+      "feed": "Free grazing, crop residues",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Very hardy small draught cattle in tribal areas",
+      "avg_weight_kg": 220,
+      "lactation_days": 200
+    },
+    "Ponwar": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Sub-humid terai",
+      "origin": "Pilibhit, Uttar Pradesh",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Agile light draught; alert temperament",
+      "avg_weight_kg": 280,
+      "lactation_days": 200
+    },
+    "Purnea": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Humid Gangetic plains",
+      "origin": "Purnea, Bihar",
+      "feed": "Paddy straw, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose smallholder cattle in east Bihar",
+      "avg_weight_kg": 280,
+      "lactation_days": 220
+    },
+    "Poda_Thurpu": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Nalgonda, Telangana",
+      "feed": "Grazing, sorghum stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught cattle with distinctive white-spotted face",
+      "avg_weight_kg": 280,
+      "lactation_days": 210
+    },
+    "Konkan_Kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Konkan coast, Maharashtra",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hardy cattle for high-rainfall coastal strips",
+      "avg_weight_kg": 200,
+      "lactation_days": 210
+    },
+    "Himachali_Pahari": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Himachal Pradesh",
+      "feed": "Hill grazing, fodder trees, straw",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle for steep terrain and cold winters",
+      "avg_weight_kg": 180,
+      "lactation_days": 220
+    },
+    "Dagri": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Dahod, Gujarat",
+      "feed": "Grazing, maize stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Light, agile draught cattle for tribal Gujarat",
+      "avg_weight_kg": 300,
+      "lactation_days": 220
+    },
+    "Khariar": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Nuapada, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Compact draught cattle for western Odisha",
+      "avg_weight_kg": 240,
+      "lactation_days": 210
+    },
+    "Nari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Arid",
+      "origin": "Sirohi / Pali, Rajasthan",
+      "feed": "Desert grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose desert cattle",
+      "avg_weight_kg": 320,
+      "lactation_days": 240
+    },
+    "Shweta_Kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Goa",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small white coastal cattle; low input needs",
+      "avg_weight_kg": 200,
+      "lactation_days": 210
+    },
+    "Thutho": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Cold humid hills",
+      "origin": "Nagaland",
+      "feed": "Forest grazing, crop residues",
+      "disease_risks": [
+        "FMD",
+        "Parasites"
+      ],
+      "best_for": "Hardy hill cattle kept by smallholders in the north-east",
+      "avg_weight_kg": 200,
+      "lactation_days": 200
+    },
+    "Frieswal": {
+      "milk_yield": "15-20 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Holstein Friesian x Sahiwal), developed in India",
+      "feed": "Balanced concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "FMD"
+      ],
+      "best_for": "High-yield crossbred dairy with partial heat tolerance",
+      "avg_weight_kg": 470,
+      "lactation_days": 300
+    },
+    "Karan_Swiss": {
+      "milk_yield": "14-18 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Brown Swiss x Sahiwal/Red Sindhi), NDRI Karnal",
+      "feed": "Concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever"
+      ],
+      "best_for": "Crossbred dairy with good persistency",
+      "avg_weight_kg": 450,
+      "lactation_days": 300
+    },
+    "Holstein": {
+      "milk_yield": "25-35 litres/day",
+      "climate": "Temperate, cooler regions",
+      "origin": "Netherlands / Germany",
+      "feed": "High-energy concentrate, maize silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "Ketosis"
+      ],
+      "best_for": "Maximum milk volume where cooling is available",
+      "avg_weight_kg": 680,
+      "lactation_days": 305
+    },
+    "Jersey": {
+      "milk_yield": "12-20 litres/day",
+      "climate": "Temperate to warm",
+      "origin": "Jersey, Channel Islands",
+      "feed": "Balanced concentrate with green fodder",
+      "disease_risks": [
+        "Milk fever",
+        "Bloat",
+        "Mastitis"
+      ],
+      "best_for": "High-fat milk; smaller frame than Holstein",
+      "avg_weight_kg": 410,
+      "lactation_days": 300
+    }
+  },
+  "buffalo": {
+    "Murrah": {
+      "milk_yield": "15-25 litres/day",
+      "climate": "Hot, semi-arid to humid",
+      "origin": "Haryana / Punjab",
+      "feed": "Green fodder, dry fodder, concentrate mix",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Highest-yielding buffalo breed; very high fat milk",
+      "avg_weight_kg": 550,
+      "lactation_days": 300
+    },
+    "Nili_Ravi": {
+      "milk_yield": "12-18 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Sutlej and Ravi valleys, Punjab",
+      "feed": "Berseem, maize fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "High-yield dairy buffalo; wall-eyes and white markings",
+      "avg_weight_kg": 550,
+      "lactation_days": 300
+    },
+    "Jaffarabadi": {
+      "milk_yield": "10-16 litres/day",
+      "climate": "Hot, semi-arid coastal",
+      "origin": "Gir forest / Jafrabad, Gujarat",
+      "feed": "Green fodder, dry roughage, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Heaviest Indian buffalo; very rich milk",
+      "avg_weight_kg": 700,
+      "lactation_days": 290
+    },
+    "Mehsana": {
+      "milk_yield": "10-15 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Mehsana, Gujarat",
+      "feed": "Green fodder, cottonseed cake, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Reliable dairy buffalo with a long lactation",
+      "avg_weight_kg": 500,
+      "lactation_days": 300
+    },
+    "Surti": {
+      "milk_yield": "8-12 litres/day",
+      "climate": "Hot, humid",
+      "origin": "Surat / Kheda, Gujarat",
+      "feed": "Green fodder, dry fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Very high fat content, often above 7%",
+      "avg_weight_kg": 410,
+      "lactation_days": 290
+    },
+    "Banni": {
+      "milk_yield": "10-14 litres/day",
+      "climate": "Arid desert grassland",
+      "origin": "Banni grasslands, Kutch, Gujarat",
+      "feed": "Night grazing on saline grassland, minimal concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Tick fever"
+      ],
+      "best_for": "Dairy buffalo that thrives on desert grazing alone",
+      "avg_weight_kg": 475,
+      "lactation_days": 290
+    },
+    "Bhadawari": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid ravines",
+      "origin": "Chambal ravines, UP / MP",
+      "feed": "Grazing on ravine scrub, crop residues",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Highest butterfat of any buffalo (often 8-13%); ghee making",
+      "avg_weight_kg": 400,
+      "lactation_days": 270
+    },
+    "Nagpuri": {
+      "milk_yield": "4-7 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Vidarbha, Maharashtra",
+      "feed": "Sorghum stover, grazing, concentrate",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; long flat curved horns, good draught",
+      "avg_weight_kg": 430,
+      "lactation_days": 270
+    },
+    "Toda": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Cool high-altitude grassland",
+      "origin": "Nilgiri hills, Tamil Nadu",
+      "feed": "Free grazing on shola grassland",
+      "disease_risks": [
+        "Parasites",
+        "Foot rot"
+      ],
+      "best_for": "Semi-wild breed central to Toda pastoral culture",
+      "avg_weight_kg": 380,
+      "lactation_days": 230
+    },
+    "Pandharpuri": {
+      "milk_yield": "6-9 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Solapur, Maharashtra",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Distinctive long sword-like horns; hardy dairy buffalo",
+      "avg_weight_kg": 450,
+      "lactation_days": 280
+    },
+    "Chilika": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Humid brackish coastal",
+      "origin": "Chilika lake, Odisha",
+      "feed": "Saline marsh grazing, paddy straw",
+      "disease_risks": [
+        "Parasites",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Tolerates brackish water and marshland grazing",
+      "avg_weight_kg": 350,
+      "lactation_days": 250
+    },
+    "Marathwadi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Marathwada, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose buffalo for dryland Marathwada",
+      "avg_weight_kg": 400,
+      "lactation_days": 260
+    },
+    "Kalahandi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Kalahandi, Odisha",
+      "feed": "Forest grazing, paddy straw",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Draught and modest milk in tribal Odisha",
+      "avg_weight_kg": 380,
+      "lactation_days": 240
+    },
+    "Gojri": {
+      "milk_yield": "5-7 litres/day",
+      "climate": "Sub-tropical foothills",
+      "origin": "Shivalik foothills, Punjab / HP",
+      "feed": "Migratory grazing, green fodder",
+      "disease_risks": [
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Buffalo of the migratory Gujjar herders",
+      "avg_weight_kg": 420,
+      "lactation_days": 260
+    },
+    "Chhattisgarhi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Chhattisgarh",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Draught and household milk for smallholders",
+      "avg_weight_kg": 350,
+      "lactation_days": 240
+    },
+    "Bargur": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hilly forest",
+      "origin": "Bargur hills, Tamil Nadu",
+      "feed": "Forest grazing",
+      "disease_risks": [
+        "Parasites",
+        "Foot rot"
+      ],
+      "best_for": "Small hill buffalo reared in forest herds",
+      "avg_weight_kg": 320,
+      "lactation_days": 230
+    },
+    "Luitswamp": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, very humid",
+      "origin": "Brahmaputra valley, Assam",
+      "feed": "Marsh grazing, paddy straw",
+      "disease_risks": [
+        "Parasites",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Swamp buffalo used for ploughing wet paddy",
+      "avg_weight_kg": 350,
+      "lactation_days": 220
+    },
+    "Manda": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot upland",
+      "origin": "Koraput, Odisha",
+      "feed": "Hill grazing, crop residues",
+      "disease_risks": [
+        "Parasites",
+        "HS"
+      ],
+      "best_for": "Small draught buffalo of the Eastern Ghats",
+      "avg_weight_kg": 300,
+      "lactation_days": 220
+    },
+    "Godavari": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Humid coastal delta",
+      "origin": "Godavari delta, Andhra Pradesh",
+      "feed": "Paddy straw, green fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Delta dairy buffalo",
+      "avg_weight_kg": 400,
+      "lactation_days": 260
+    },
+    "Sambalpuri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Sambalpur, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Dual purpose buffalo for western Odisha",
+      "avg_weight_kg": 360,
+      "lactation_days": 240
+    },
+    "South_Kanara": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Dakshina Kannada, Karnataka",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "Foot rot",
+        "Parasites"
+      ],
+      "best_for": "Coastal buffalo; also raced in traditional Kambala",
+      "avg_weight_kg": 330,
+      "lactation_days": 220
+    }
+  },
+  "aliases": {
+    "jaffrabadi": "jaffarabadi",
+    "jafarabadi": "jaffarabadi",
+    "jafrabadi": "jaffarabadi",
+    "gangatri": "gangatiri",
+    "gangatari": "gangatiri",
+    "bhelai": "bhelahi",
+    "ghumsari": "ghumusari",
+    "poda_thirupu": "poda_thirupu",
+    "luit": "luitswamp",
+    "luit_swamp": "luitswamp",
+    "ongole_dwarf": "ongole",
+    "malnad_gidda": "malnad_gidda"
+  },
+  "index": {
+    "cattle crossbreed": {
+      "milk_yield": "Varies by parent breeds and management",
+      "climate": "Depends on the cross; often selected for local adaptability",
+      "origin": "Mixed cattle lineage",
+      "feed": "Balanced green fodder, dry fodder, minerals, and concentrate based on milk yield",
+      "disease_risks": [
+        "Mastitis",
+        "FMD",
+        "Tick-borne disease",
+        "Heat stress"
+      ],
+      "best_for": "Combining local hardiness with improved milk productivity",
+      "avg_weight_kg": "varies",
+      "lactation_days": "varies",
+      "species": "Cattle"
+    },
+    "crossbreed": {
+      "milk_yield": "Varies by parent breeds and management",
+      "climate": "Depends on the cross; often selected for local adaptability",
+      "origin": "Mixed cattle lineage",
+      "feed": "Balanced green fodder, dry fodder, minerals, and concentrate based on milk yield",
+      "disease_risks": [
+        "Mastitis",
+        "FMD",
+        "Tick-borne disease",
+        "Heat stress"
+      ],
+      "best_for": "Combining local hardiness with improved milk productivity",
+      "avg_weight_kg": "varies",
+      "lactation_days": "varies",
+      "species": "Cattle"
+    },
+    "cattle_crossbreed": {
+      "milk_yield": "Varies by parent breeds and management",
+      "climate": "Depends on the cross; often selected for local adaptability",
+      "origin": "Mixed cattle lineage",
+      "feed": "Balanced green fodder, dry fodder, minerals, and concentrate based on milk yield",
+      "disease_risks": [
+        "Mastitis",
+        "FMD",
+        "Tick-borne disease",
+        "Heat stress"
+      ],
+      "best_for": "Combining local hardiness with improved milk productivity",
+      "avg_weight_kg": "varies",
+      "lactation_days": "varies",
+      "species": "Cattle"
+    },
+    "cattle_gir": {
+      "milk_yield": "10-15 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Saurashtra, Gujarat",
+      "feed": "Green fodder, dry roughage, cottonseed cake",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "Brucellosis"
+      ],
+      "best_for": "Heat-tolerant milk production; widely used for crossbreeding",
+      "avg_weight_kg": 385,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "gir": {
+      "milk_yield": "10-15 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Saurashtra, Gujarat",
+      "feed": "Green fodder, dry roughage, cottonseed cake",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "Brucellosis"
+      ],
+      "best_for": "Heat-tolerant milk production; widely used for crossbreeding",
+      "avg_weight_kg": 385,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "cattle gir": {
+      "milk_yield": "10-15 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Saurashtra, Gujarat",
+      "feed": "Green fodder, dry roughage, cottonseed cake",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "Brucellosis"
+      ],
+      "best_for": "Heat-tolerant milk production; widely used for crossbreeding",
+      "avg_weight_kg": 385,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "red sindhi": {
+      "milk_yield": "6-10 litres/day",
+      "climate": "Very hot and dry",
+      "origin": "Sindh region; now across India",
+      "feed": "Dry fodder with minimal concentrate",
+      "disease_risks": [
+        "Tick fever",
+        "Theileriosis",
+        "FMD"
+      ],
+      "best_for": "Hardy dairy breed for harsh, low-input conditions",
+      "avg_weight_kg": 340,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "cattle red sindhi": {
+      "milk_yield": "6-10 litres/day",
+      "climate": "Very hot and dry",
+      "origin": "Sindh region; now across India",
+      "feed": "Dry fodder with minimal concentrate",
+      "disease_risks": [
+        "Tick fever",
+        "Theileriosis",
+        "FMD"
+      ],
+      "best_for": "Hardy dairy breed for harsh, low-input conditions",
+      "avg_weight_kg": 340,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "cattle_red_sindhi": {
+      "milk_yield": "6-10 litres/day",
+      "climate": "Very hot and dry",
+      "origin": "Sindh region; now across India",
+      "feed": "Dry fodder with minimal concentrate",
+      "disease_risks": [
+        "Tick fever",
+        "Theileriosis",
+        "FMD"
+      ],
+      "best_for": "Hardy dairy breed for harsh, low-input conditions",
+      "avg_weight_kg": 340,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "red_sindhi": {
+      "milk_yield": "6-10 litres/day",
+      "climate": "Very hot and dry",
+      "origin": "Sindh region; now across India",
+      "feed": "Dry fodder with minimal concentrate",
+      "disease_risks": [
+        "Tick fever",
+        "Theileriosis",
+        "FMD"
+      ],
+      "best_for": "Hardy dairy breed for harsh, low-input conditions",
+      "avg_weight_kg": 340,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "cattle_sahiwal": {
+      "milk_yield": "8-12 litres/day",
+      "climate": "Hot and humid",
+      "origin": "Punjab region",
+      "feed": "Wheat straw, green fodder, mustard cake",
+      "disease_risks": [
+        "Tick fever",
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Best indigenous dairy breed; strong heat tolerance",
+      "avg_weight_kg": 450,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "sahiwal": {
+      "milk_yield": "8-12 litres/day",
+      "climate": "Hot and humid",
+      "origin": "Punjab region",
+      "feed": "Wheat straw, green fodder, mustard cake",
+      "disease_risks": [
+        "Tick fever",
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Best indigenous dairy breed; strong heat tolerance",
+      "avg_weight_kg": 450,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "cattle sahiwal": {
+      "milk_yield": "8-12 litres/day",
+      "climate": "Hot and humid",
+      "origin": "Punjab region",
+      "feed": "Wheat straw, green fodder, mustard cake",
+      "disease_risks": [
+        "Tick fever",
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Best indigenous dairy breed; strong heat tolerance",
+      "avg_weight_kg": 450,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "rathi": {
+      "milk_yield": "6-8 litres/day",
+      "climate": "Arid desert",
+      "origin": "Rajasthan",
+      "feed": "Desert grasses, guar, dry roughage",
+      "disease_risks": [
+        "Tick fever",
+        "FMD"
+      ],
+      "best_for": "Dairy in arid zones with scarce fodder",
+      "avg_weight_kg": 320,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "cattle rathi": {
+      "milk_yield": "6-8 litres/day",
+      "climate": "Arid desert",
+      "origin": "Rajasthan",
+      "feed": "Desert grasses, guar, dry roughage",
+      "disease_risks": [
+        "Tick fever",
+        "FMD"
+      ],
+      "best_for": "Dairy in arid zones with scarce fodder",
+      "avg_weight_kg": 320,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "cattle_rathi": {
+      "milk_yield": "6-8 litres/day",
+      "climate": "Arid desert",
+      "origin": "Rajasthan",
+      "feed": "Desert grasses, guar, dry roughage",
+      "disease_risks": [
+        "Tick fever",
+        "FMD"
+      ],
+      "best_for": "Dairy in arid zones with scarce fodder",
+      "avg_weight_kg": 320,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "cattle_tharparkar": {
+      "milk_yield": "7-10 litres/day",
+      "climate": "Arid, drought-prone",
+      "origin": "Thar desert, Rajasthan",
+      "feed": "Sparse grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; exceptional drought tolerance",
+      "avg_weight_kg": 400,
+      "lactation_days": 290,
+      "species": "Cattle"
+    },
+    "tharparkar": {
+      "milk_yield": "7-10 litres/day",
+      "climate": "Arid, drought-prone",
+      "origin": "Thar desert, Rajasthan",
+      "feed": "Sparse grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; exceptional drought tolerance",
+      "avg_weight_kg": 400,
+      "lactation_days": 290,
+      "species": "Cattle"
+    },
+    "cattle tharparkar": {
+      "milk_yield": "7-10 litres/day",
+      "climate": "Arid, drought-prone",
+      "origin": "Thar desert, Rajasthan",
+      "feed": "Sparse grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; exceptional drought tolerance",
+      "avg_weight_kg": 400,
+      "lactation_days": 290,
+      "species": "Cattle"
+    },
+    "kankrej": {
+      "milk_yield": "5-8 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Kutch, Gujarat / Rajasthan",
+      "feed": "Green fodder, dry roughage, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; powerful draught animal with a fast gait",
+      "avg_weight_kg": 480,
+      "lactation_days": 290,
+      "species": "Cattle"
+    },
+    "cattle_kankrej": {
+      "milk_yield": "5-8 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Kutch, Gujarat / Rajasthan",
+      "feed": "Green fodder, dry roughage, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; powerful draught animal with a fast gait",
+      "avg_weight_kg": 480,
+      "lactation_days": 290,
+      "species": "Cattle"
+    },
+    "cattle kankrej": {
+      "milk_yield": "5-8 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Kutch, Gujarat / Rajasthan",
+      "feed": "Green fodder, dry roughage, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; powerful draught animal with a fast gait",
+      "avg_weight_kg": 480,
+      "lactation_days": 290,
+      "species": "Cattle"
+    },
+    "cattle hariana": {
+      "milk_yield": "4-7 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Dual purpose; draught work and household milk",
+      "avg_weight_kg": 430,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "cattle_hariana": {
+      "milk_yield": "4-7 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Dual purpose; draught work and household milk",
+      "avg_weight_kg": 430,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "hariana": {
+      "milk_yield": "4-7 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Dual purpose; draught work and household milk",
+      "avg_weight_kg": 430,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "cattle_hansi": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Hansi, Hisar district, Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Local Hariana-type strain; dual purpose farm cattle",
+      "avg_weight_kg": 420,
+      "lactation_days": 265,
+      "species": "Cattle"
+    },
+    "hansi": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Hansi, Hisar district, Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Local Hariana-type strain; dual purpose farm cattle",
+      "avg_weight_kg": 420,
+      "lactation_days": 265,
+      "species": "Cattle"
+    },
+    "cattle hansi": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Hansi, Hisar district, Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Local Hariana-type strain; dual purpose farm cattle",
+      "avg_weight_kg": 420,
+      "lactation_days": 265,
+      "species": "Cattle"
+    },
+    "cattle hissar": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Hisar, Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Hariana-type strain selected around the Hisar farm herds",
+      "avg_weight_kg": 430,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "hissar": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Hisar, Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Hariana-type strain selected around the Hisar farm herds",
+      "avg_weight_kg": 430,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "cattle_hissar": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Hisar, Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Hariana-type strain selected around the Hisar farm herds",
+      "avg_weight_kg": 430,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "cattle_ongole": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, humid coastal",
+      "origin": "Prakasam district, Andhra Pradesh",
+      "feed": "Paddy straw, green fodder, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Black quarter"
+      ],
+      "best_for": "Heavy draught and beef-type frame; heat and tick resistant",
+      "avg_weight_kg": 500,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "ongole": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, humid coastal",
+      "origin": "Prakasam district, Andhra Pradesh",
+      "feed": "Paddy straw, green fodder, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Black quarter"
+      ],
+      "best_for": "Heavy draught and beef-type frame; heat and tick resistant",
+      "avg_weight_kg": 500,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "cattle ongole": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, humid coastal",
+      "origin": "Prakasam district, Andhra Pradesh",
+      "feed": "Paddy straw, green fodder, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Black quarter"
+      ],
+      "best_for": "Heavy draught and beef-type frame; heat and tick resistant",
+      "avg_weight_kg": 500,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "krishna_valley": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid black-soil tracts",
+      "origin": "Krishna river valley, Karnataka",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Heavy draught in deep black-cotton soil",
+      "avg_weight_kg": 500,
+      "lactation_days": 260,
+      "species": "Cattle"
+    },
+    "cattle krishna valley": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid black-soil tracts",
+      "origin": "Krishna river valley, Karnataka",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Heavy draught in deep black-cotton soil",
+      "avg_weight_kg": 500,
+      "lactation_days": 260,
+      "species": "Cattle"
+    },
+    "cattle_krishna_valley": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid black-soil tracts",
+      "origin": "Krishna river valley, Karnataka",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Heavy draught in deep black-cotton soil",
+      "avg_weight_kg": 500,
+      "lactation_days": 260,
+      "species": "Cattle"
+    },
+    "krishna valley": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid black-soil tracts",
+      "origin": "Krishna river valley, Karnataka",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Heavy draught in deep black-cotton soil",
+      "avg_weight_kg": 500,
+      "lactation_days": 260,
+      "species": "Cattle"
+    },
+    "cattle deoni": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Semi-arid Deccan plateau",
+      "origin": "Latur, Maharashtra",
+      "feed": "Sorghum stover, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; steady milk with good draught ability",
+      "avg_weight_kg": 410,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "cattle_deoni": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Semi-arid Deccan plateau",
+      "origin": "Latur, Maharashtra",
+      "feed": "Sorghum stover, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; steady milk with good draught ability",
+      "avg_weight_kg": 410,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "deoni": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Semi-arid Deccan plateau",
+      "origin": "Latur, Maharashtra",
+      "feed": "Sorghum stover, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; steady milk with good draught ability",
+      "avg_weight_kg": 410,
+      "lactation_days": 280,
+      "species": "Cattle"
+    },
+    "khillari": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, dry Deccan",
+      "origin": "Maharashtra / North Karnataka",
+      "feed": "Dry roughage, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast, powerful draught; low milk output",
+      "avg_weight_kg": 450,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle_khillari": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, dry Deccan",
+      "origin": "Maharashtra / North Karnataka",
+      "feed": "Dry roughage, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast, powerful draught; low milk output",
+      "avg_weight_kg": 450,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle khillari": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, dry Deccan",
+      "origin": "Maharashtra / North Karnataka",
+      "feed": "Dry roughage, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast, powerful draught; low milk output",
+      "avg_weight_kg": 450,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "hallikar": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Dry southern plateau",
+      "origin": "Tumkur / Mysore, Karnataka",
+      "feed": "Grazing, ragi straw, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Premier draught breed; foundation of Amrit Mahal",
+      "avg_weight_kg": 340,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle_hallikar": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Dry southern plateau",
+      "origin": "Tumkur / Mysore, Karnataka",
+      "feed": "Grazing, ragi straw, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Premier draught breed; foundation of Amrit Mahal",
+      "avg_weight_kg": 340,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle hallikar": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Dry southern plateau",
+      "origin": "Tumkur / Mysore, Karnataka",
+      "feed": "Grazing, ragi straw, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Premier draught breed; foundation of Amrit Mahal",
+      "avg_weight_kg": 340,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle amritmahal": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Dry southern plateau",
+      "origin": "Karnataka",
+      "feed": "Extensive grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast draught and cart work; very hardy",
+      "avg_weight_kg": 350,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle_amritmahal": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Dry southern plateau",
+      "origin": "Karnataka",
+      "feed": "Extensive grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast draught and cart work; very hardy",
+      "avg_weight_kg": 350,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "amritmahal": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Dry southern plateau",
+      "origin": "Karnataka",
+      "feed": "Extensive grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast draught and cart work; very hardy",
+      "avg_weight_kg": 350,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle_kangayam": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Kongu region, Tamil Nadu",
+      "feed": "Kolukattai grass, dry fodder, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Strong draught; well suited to dry-land farming",
+      "avg_weight_kg": 400,
+      "lactation_days": 250,
+      "species": "Cattle"
+    },
+    "kangayam": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Kongu region, Tamil Nadu",
+      "feed": "Kolukattai grass, dry fodder, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Strong draught; well suited to dry-land farming",
+      "avg_weight_kg": 400,
+      "lactation_days": 250,
+      "species": "Cattle"
+    },
+    "cattle kangayam": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Kongu region, Tamil Nadu",
+      "feed": "Kolukattai grass, dry fodder, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Strong draught; well suited to dry-land farming",
+      "avg_weight_kg": 400,
+      "lactation_days": 250,
+      "species": "Cattle"
+    },
+    "cattle_pulikulam": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Madurai / Sivaganga, Tamil Nadu",
+      "feed": "Free grazing on common land",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught and traditional jallikattu stock; reared in herds",
+      "avg_weight_kg": 300,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "pulikulam": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Madurai / Sivaganga, Tamil Nadu",
+      "feed": "Free grazing on common land",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught and traditional jallikattu stock; reared in herds",
+      "avg_weight_kg": 300,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle pulikulam": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Madurai / Sivaganga, Tamil Nadu",
+      "feed": "Free grazing on common land",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught and traditional jallikattu stock; reared in herds",
+      "avg_weight_kg": 300,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "umblachery": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Humid coastal delta",
+      "origin": "Nagapattinam, Tamil Nadu",
+      "feed": "Paddy straw, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Wet-land ploughing in marshy paddy fields",
+      "avg_weight_kg": 300,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle umblachery": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Humid coastal delta",
+      "origin": "Nagapattinam, Tamil Nadu",
+      "feed": "Paddy straw, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Wet-land ploughing in marshy paddy fields",
+      "avg_weight_kg": 300,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle_umblachery": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Humid coastal delta",
+      "origin": "Nagapattinam, Tamil Nadu",
+      "feed": "Paddy straw, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Wet-land ploughing in marshy paddy fields",
+      "avg_weight_kg": 300,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle bargur": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hilly forest tracts",
+      "origin": "Bargur hills, Erode, Tamil Nadu",
+      "feed": "Forest grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Agile draught on hilly terrain; known for speed",
+      "avg_weight_kg": 300,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle_bargur": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hilly forest tracts",
+      "origin": "Bargur hills, Erode, Tamil Nadu",
+      "feed": "Forest grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Agile draught on hilly terrain; known for speed",
+      "avg_weight_kg": 300,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "bargur": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hilly forest tracts",
+      "origin": "Bargur hills, Erode, Tamil Nadu",
+      "feed": "Forest grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Agile draught on hilly terrain; known for speed",
+      "avg_weight_kg": 300,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "vechur": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, humid tropical",
+      "origin": "Kottayam, Kerala",
+      "feed": "Green fodder, kitchen residues, grazing",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Smallest cattle breed in the world; very low feed needs",
+      "avg_weight_kg": 130,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle vechur": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, humid tropical",
+      "origin": "Kottayam, Kerala",
+      "feed": "Green fodder, kitchen residues, grazing",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Smallest cattle breed in the world; very low feed needs",
+      "avg_weight_kg": 130,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle_vechur": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, humid tropical",
+      "origin": "Kottayam, Kerala",
+      "feed": "Green fodder, kitchen residues, grazing",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Smallest cattle breed in the world; very low feed needs",
+      "avg_weight_kg": 130,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle_kasargod": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Kasaragod, Kerala",
+      "feed": "Grazing, green fodder, agricultural residues",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf backyard cattle; disease-resistant and low input",
+      "avg_weight_kg": 150,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "kasargod": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Kasaragod, Kerala",
+      "feed": "Grazing, green fodder, agricultural residues",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf backyard cattle; disease-resistant and low input",
+      "avg_weight_kg": 150,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle kasargod": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Kasaragod, Kerala",
+      "feed": "Grazing, green fodder, agricultural residues",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf backyard cattle; disease-resistant and low input",
+      "avg_weight_kg": 150,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle malnad gidda": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Western Ghats, Karnataka",
+      "feed": "Forest grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf hill breed; thrives in high-rainfall forest country",
+      "avg_weight_kg": 120,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "malnad gidda": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Western Ghats, Karnataka",
+      "feed": "Forest grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf hill breed; thrives in high-rainfall forest country",
+      "avg_weight_kg": 120,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle_malnad_gidda": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Western Ghats, Karnataka",
+      "feed": "Forest grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf hill breed; thrives in high-rainfall forest country",
+      "avg_weight_kg": 120,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "malnad_gidda": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Western Ghats, Karnataka",
+      "feed": "Forest grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf hill breed; thrives in high-rainfall forest country",
+      "avg_weight_kg": 120,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "nagori": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Arid",
+      "origin": "Nagaur, Rajasthan",
+      "feed": "Dry fodder, guar, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast trotting draught bullocks",
+      "avg_weight_kg": 400,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle nagori": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Arid",
+      "origin": "Nagaur, Rajasthan",
+      "feed": "Dry fodder, guar, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast trotting draught bullocks",
+      "avg_weight_kg": 400,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle_nagori": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Arid",
+      "origin": "Nagaur, Rajasthan",
+      "feed": "Dry fodder, guar, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast trotting draught bullocks",
+      "avg_weight_kg": 400,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle_nimari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nimar, Madhya Pradesh",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; sturdy draught with moderate milk",
+      "avg_weight_kg": 400,
+      "lactation_days": 260,
+      "species": "Cattle"
+    },
+    "nimari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nimar, Madhya Pradesh",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; sturdy draught with moderate milk",
+      "avg_weight_kg": 400,
+      "lactation_days": 260,
+      "species": "Cattle"
+    },
+    "cattle nimari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nimar, Madhya Pradesh",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; sturdy draught with moderate milk",
+      "avg_weight_kg": 400,
+      "lactation_days": 260,
+      "species": "Cattle"
+    },
+    "cattle dangi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Ahmednagar / Nashik, Maharashtra",
+      "feed": "Grazing, green fodder, dry roughage",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Draught in heavy-rainfall hill country; oily coat sheds water",
+      "avg_weight_kg": 350,
+      "lactation_days": 250,
+      "species": "Cattle"
+    },
+    "dangi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Ahmednagar / Nashik, Maharashtra",
+      "feed": "Grazing, green fodder, dry roughage",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Draught in heavy-rainfall hill country; oily coat sheds water",
+      "avg_weight_kg": 350,
+      "lactation_days": 250,
+      "species": "Cattle"
+    },
+    "cattle_dangi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Ahmednagar / Nashik, Maharashtra",
+      "feed": "Grazing, green fodder, dry roughage",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Draught in heavy-rainfall hill country; oily coat sheds water",
+      "avg_weight_kg": 350,
+      "lactation_days": 250,
+      "species": "Cattle"
+    },
+    "cattle_kenkatha": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Bundelkhand, UP / MP",
+      "feed": "Dry fodder, grazing on scrub",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small hardy draught for rocky Bundelkhand terrain",
+      "avg_weight_kg": 280,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle kenkatha": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Bundelkhand, UP / MP",
+      "feed": "Dry fodder, grazing on scrub",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small hardy draught for rocky Bundelkhand terrain",
+      "avg_weight_kg": 280,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "kenkatha": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Bundelkhand, UP / MP",
+      "feed": "Dry fodder, grazing on scrub",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small hardy draught for rocky Bundelkhand terrain",
+      "avg_weight_kg": 280,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle_kenwariya": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Bundelkhand, Madhya Pradesh",
+      "feed": "Scrub grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Compact grey draught cattle; close kin of the Kenkatha",
+      "avg_weight_kg": 290,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle kenwariya": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Bundelkhand, Madhya Pradesh",
+      "feed": "Scrub grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Compact grey draught cattle; close kin of the Kenkatha",
+      "avg_weight_kg": 290,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "kenwariya": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Bundelkhand, Madhya Pradesh",
+      "feed": "Scrub grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Compact grey draught cattle; close kin of the Kenkatha",
+      "avg_weight_kg": 290,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "kherigarh": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Sub-humid plains",
+      "origin": "Kheri, Uttar Pradesh",
+      "feed": "Grazing, paddy and wheat straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Active light draught; largely grazed on forest margins",
+      "avg_weight_kg": 300,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle_kherigarh": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Sub-humid plains",
+      "origin": "Kheri, Uttar Pradesh",
+      "feed": "Grazing, paddy and wheat straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Active light draught; largely grazed on forest margins",
+      "avg_weight_kg": 300,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle kherigarh": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Sub-humid plains",
+      "origin": "Kheri, Uttar Pradesh",
+      "feed": "Grazing, paddy and wheat straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Active light draught; largely grazed on forest margins",
+      "avg_weight_kg": 300,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle_alambadi": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Dry hilly forest",
+      "origin": "Dharmapuri, Tamil Nadu",
+      "feed": "Forest grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Hardy draught; a threatened breed with small numbers left",
+      "avg_weight_kg": 300,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "alambadi": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Dry hilly forest",
+      "origin": "Dharmapuri, Tamil Nadu",
+      "feed": "Forest grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Hardy draught; a threatened breed with small numbers left",
+      "avg_weight_kg": 300,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle alambadi": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Dry hilly forest",
+      "origin": "Dharmapuri, Tamil Nadu",
+      "feed": "Forest grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Hardy draught; a threatened breed with small numbers left",
+      "avg_weight_kg": 300,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "poda thirupu": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nalgonda / Suryapet, Telangana",
+      "feed": "Grazing, paddy straw, concentrate",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; distinctive white-spotted red coat",
+      "avg_weight_kg": 340,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "poda_thirupu": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nalgonda / Suryapet, Telangana",
+      "feed": "Grazing, paddy straw, concentrate",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; distinctive white-spotted red coat",
+      "avg_weight_kg": 340,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle poda thirupu": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nalgonda / Suryapet, Telangana",
+      "feed": "Grazing, paddy straw, concentrate",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; distinctive white-spotted red coat",
+      "avg_weight_kg": 340,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle_poda_thirupu": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nalgonda / Suryapet, Telangana",
+      "feed": "Grazing, paddy straw, concentrate",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; distinctive white-spotted red coat",
+      "avg_weight_kg": 340,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "bhelahi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Bhelahi tract, Chhattisgarh",
+      "feed": "Scrub grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Hardy small draught cattle for smallholders",
+      "avg_weight_kg": 280,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle_bhelahi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Bhelahi tract, Chhattisgarh",
+      "feed": "Scrub grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Hardy small draught cattle for smallholders",
+      "avg_weight_kg": 280,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle bhelahi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Bhelahi tract, Chhattisgarh",
+      "feed": "Scrub grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Hardy small draught cattle for smallholders",
+      "avg_weight_kg": 280,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle ghumusari": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, humid",
+      "origin": "Ganjam, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small hardy draught cattle; white coat, compact frame",
+      "avg_weight_kg": 250,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle_ghumusari": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, humid",
+      "origin": "Ganjam, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small hardy draught cattle; white coat, compact frame",
+      "avg_weight_kg": 250,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "ghumusari": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, humid",
+      "origin": "Ganjam, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small hardy draught cattle; white coat, compact frame",
+      "avg_weight_kg": 250,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "ayrshire": {
+      "milk_yield": "18-25 litres/day",
+      "climate": "Temperate; needs shade and cooling in Indian summers",
+      "origin": "Ayrshire, Scotland",
+      "feed": "High-energy ration, green fodder, mineral mix",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "Heat stress"
+      ],
+      "best_for": "Exotic dairy breed; used in crossbreeding, not heat hardy",
+      "avg_weight_kg": 550,
+      "lactation_days": 305,
+      "species": "Cattle"
+    },
+    "cattle_ayrshire": {
+      "milk_yield": "18-25 litres/day",
+      "climate": "Temperate; needs shade and cooling in Indian summers",
+      "origin": "Ayrshire, Scotland",
+      "feed": "High-energy ration, green fodder, mineral mix",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "Heat stress"
+      ],
+      "best_for": "Exotic dairy breed; used in crossbreeding, not heat hardy",
+      "avg_weight_kg": 550,
+      "lactation_days": 305,
+      "species": "Cattle"
+    },
+    "cattle ayrshire": {
+      "milk_yield": "18-25 litres/day",
+      "climate": "Temperate; needs shade and cooling in Indian summers",
+      "origin": "Ayrshire, Scotland",
+      "feed": "High-energy ration, green fodder, mineral mix",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "Heat stress"
+      ],
+      "best_for": "Exotic dairy breed; used in crossbreeding, not heat hardy",
+      "avg_weight_kg": 550,
+      "lactation_days": 305,
+      "species": "Cattle"
+    },
+    "gangatiri": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Sub-humid Gangetic plains",
+      "origin": "Eastern UP / Bihar",
+      "feed": "Paddy straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Dual purpose along the Ganga belt",
+      "avg_weight_kg": 350,
+      "lactation_days": 260,
+      "species": "Cattle"
+    },
+    "cattle_gangatiri": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Sub-humid Gangetic plains",
+      "origin": "Eastern UP / Bihar",
+      "feed": "Paddy straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Dual purpose along the Ganga belt",
+      "avg_weight_kg": 350,
+      "lactation_days": 260,
+      "species": "Cattle"
+    },
+    "cattle gangatiri": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Sub-humid Gangetic plains",
+      "origin": "Eastern UP / Bihar",
+      "feed": "Paddy straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Dual purpose along the Ganga belt",
+      "avg_weight_kg": 350,
+      "lactation_days": 260,
+      "species": "Cattle"
+    },
+    "cattle_gaolao": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Wardha, Maharashtra / MP border",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast light draught for road and field work",
+      "avg_weight_kg": 340,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "gaolao": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Wardha, Maharashtra / MP border",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast light draught for road and field work",
+      "avg_weight_kg": 340,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle gaolao": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Wardha, Maharashtra / MP border",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast light draught for road and field work",
+      "avg_weight_kg": 340,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle mewati": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Mewat, Haryana / Rajasthan",
+      "feed": "Green fodder, dry roughage, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; docile and good for heavy ploughing",
+      "avg_weight_kg": 420,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "cattle_mewati": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Mewat, Haryana / Rajasthan",
+      "feed": "Green fodder, dry roughage, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; docile and good for heavy ploughing",
+      "avg_weight_kg": 420,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "mewati": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Mewat, Haryana / Rajasthan",
+      "feed": "Green fodder, dry roughage, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; docile and good for heavy ploughing",
+      "avg_weight_kg": 420,
+      "lactation_days": 270,
+      "species": "Cattle"
+    },
+    "cattle_red_kandhari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid Deccan",
+      "origin": "Nanded, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy draught; uniform deep-red coat",
+      "avg_weight_kg": 400,
+      "lactation_days": 250,
+      "species": "Cattle"
+    },
+    "red_kandhari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid Deccan",
+      "origin": "Nanded, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy draught; uniform deep-red coat",
+      "avg_weight_kg": 400,
+      "lactation_days": 250,
+      "species": "Cattle"
+    },
+    "cattle red kandhari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid Deccan",
+      "origin": "Nanded, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy draught; uniform deep-red coat",
+      "avg_weight_kg": 400,
+      "lactation_days": 250,
+      "species": "Cattle"
+    },
+    "red kandhari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid Deccan",
+      "origin": "Nanded, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy draught; uniform deep-red coat",
+      "avg_weight_kg": 400,
+      "lactation_days": 250,
+      "species": "Cattle"
+    },
+    "punganur": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Chittoor, Andhra Pradesh",
+      "feed": "Minimal - very efficient converter of dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "One of the smallest dairy breeds; extremely low feed needs",
+      "avg_weight_kg": 130,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle punganur": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Chittoor, Andhra Pradesh",
+      "feed": "Minimal - very efficient converter of dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "One of the smallest dairy breeds; extremely low feed needs",
+      "avg_weight_kg": 130,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle_punganur": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Chittoor, Andhra Pradesh",
+      "feed": "Minimal - very efficient converter of dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "One of the smallest dairy breeds; extremely low feed needs",
+      "avg_weight_kg": 130,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle_badri": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Uttarakhand hills",
+      "feed": "Hill grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle; milk noted for high fat",
+      "avg_weight_kg": 150,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "badri": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Uttarakhand hills",
+      "feed": "Hill grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle; milk noted for high fat",
+      "avg_weight_kg": 150,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle badri": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Uttarakhand hills",
+      "feed": "Hill grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle; milk noted for high fat",
+      "avg_weight_kg": 150,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle_siri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Cold Himalayan",
+      "origin": "Sikkim / Darjeeling hills",
+      "feed": "Hill grazing, fodder trees",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Draught and milk in steep mountain terrain",
+      "avg_weight_kg": 300,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle siri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Cold Himalayan",
+      "origin": "Sikkim / Darjeeling hills",
+      "feed": "Hill grazing, fodder trees",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Draught and milk in steep mountain terrain",
+      "avg_weight_kg": 300,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "siri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Cold Himalayan",
+      "origin": "Sikkim / Darjeeling hills",
+      "feed": "Hill grazing, fodder trees",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Draught and milk in steep mountain terrain",
+      "avg_weight_kg": 300,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle_ladakhi": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Cold high-altitude desert",
+      "origin": "Ladakh",
+      "feed": "Alfalfa, barley straw, limited grazing",
+      "disease_risks": [
+        "FMD",
+        "Respiratory infections"
+      ],
+      "best_for": "Survives extreme cold and thin air above 3000 m",
+      "avg_weight_kg": 200,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle ladakhi": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Cold high-altitude desert",
+      "origin": "Ladakh",
+      "feed": "Alfalfa, barley straw, limited grazing",
+      "disease_risks": [
+        "FMD",
+        "Respiratory infections"
+      ],
+      "best_for": "Survives extreme cold and thin air above 3000 m",
+      "avg_weight_kg": 200,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "ladakhi": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Cold high-altitude desert",
+      "origin": "Ladakh",
+      "feed": "Alfalfa, barley straw, limited grazing",
+      "disease_risks": [
+        "FMD",
+        "Respiratory infections"
+      ],
+      "best_for": "Survives extreme cold and thin air above 3000 m",
+      "avg_weight_kg": 200,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle_lakhimi": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, very humid",
+      "origin": "Assam",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Small hardy cattle for the humid Brahmaputra valley",
+      "avg_weight_kg": 160,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle lakhimi": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, very humid",
+      "origin": "Assam",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Small hardy cattle for the humid Brahmaputra valley",
+      "avg_weight_kg": 160,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "lakhimi": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, very humid",
+      "origin": "Assam",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Small hardy cattle for the humid Brahmaputra valley",
+      "avg_weight_kg": 160,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle bachaur": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Sub-humid plains",
+      "origin": "Sitamarhi, Bihar",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught in the north Bihar plains",
+      "avg_weight_kg": 320,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "bachaur": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Sub-humid plains",
+      "origin": "Sitamarhi, Bihar",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught in the north Bihar plains",
+      "avg_weight_kg": 320,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle_bachaur": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Sub-humid plains",
+      "origin": "Sitamarhi, Bihar",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught in the north Bihar plains",
+      "avg_weight_kg": 320,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "belahi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid foothills",
+      "origin": "Haryana / Chandigarh Shivalik foothills",
+      "feed": "Grazing, green fodder, straw",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; migratory herds in the Shivalik belt",
+      "avg_weight_kg": 320,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle_belahi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid foothills",
+      "origin": "Haryana / Chandigarh Shivalik foothills",
+      "feed": "Grazing, green fodder, straw",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; migratory herds in the Shivalik belt",
+      "avg_weight_kg": 320,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle belahi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid foothills",
+      "origin": "Haryana / Chandigarh Shivalik foothills",
+      "feed": "Grazing, green fodder, straw",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; migratory herds in the Shivalik belt",
+      "avg_weight_kg": 320,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle_binjharpuri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, humid coastal",
+      "origin": "Jajpur, Odisha",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught and household milk in coastal Odisha",
+      "avg_weight_kg": 300,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "binjharpuri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, humid coastal",
+      "origin": "Jajpur, Odisha",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught and household milk in coastal Odisha",
+      "avg_weight_kg": 300,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle binjharpuri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, humid coastal",
+      "origin": "Jajpur, Odisha",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught and household milk in coastal Odisha",
+      "avg_weight_kg": 300,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle_kosali": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Chhattisgarh plains",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small draught cattle for smallholder paddy farms",
+      "avg_weight_kg": 220,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle kosali": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Chhattisgarh plains",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small draught cattle for smallholder paddy farms",
+      "avg_weight_kg": 220,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "kosali": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Chhattisgarh plains",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small draught cattle for smallholder paddy farms",
+      "avg_weight_kg": 220,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle malvi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Semi-arid plateau",
+      "origin": "Malwa, Madhya Pradesh",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy grey draught cattle for the Malwa plateau",
+      "avg_weight_kg": 400,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle_malvi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Semi-arid plateau",
+      "origin": "Malwa, Madhya Pradesh",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy grey draught cattle for the Malwa plateau",
+      "avg_weight_kg": 400,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "malvi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Semi-arid plateau",
+      "origin": "Malwa, Madhya Pradesh",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy grey draught cattle for the Malwa plateau",
+      "avg_weight_kg": 400,
+      "lactation_days": 230,
+      "species": "Cattle"
+    },
+    "cattle motu": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Hot, humid tribal uplands",
+      "origin": "Koraput, Odisha / AP border",
+      "feed": "Free grazing, crop residues",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Very hardy small draught cattle in tribal areas",
+      "avg_weight_kg": 220,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "motu": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Hot, humid tribal uplands",
+      "origin": "Koraput, Odisha / AP border",
+      "feed": "Free grazing, crop residues",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Very hardy small draught cattle in tribal areas",
+      "avg_weight_kg": 220,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle_motu": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Hot, humid tribal uplands",
+      "origin": "Koraput, Odisha / AP border",
+      "feed": "Free grazing, crop residues",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Very hardy small draught cattle in tribal areas",
+      "avg_weight_kg": 220,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "ponwar": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Sub-humid terai",
+      "origin": "Pilibhit, Uttar Pradesh",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Agile light draught; alert temperament",
+      "avg_weight_kg": 280,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle ponwar": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Sub-humid terai",
+      "origin": "Pilibhit, Uttar Pradesh",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Agile light draught; alert temperament",
+      "avg_weight_kg": 280,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle_ponwar": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Sub-humid terai",
+      "origin": "Pilibhit, Uttar Pradesh",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Agile light draught; alert temperament",
+      "avg_weight_kg": 280,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "purnea": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Humid Gangetic plains",
+      "origin": "Purnea, Bihar",
+      "feed": "Paddy straw, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose smallholder cattle in east Bihar",
+      "avg_weight_kg": 280,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle_purnea": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Humid Gangetic plains",
+      "origin": "Purnea, Bihar",
+      "feed": "Paddy straw, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose smallholder cattle in east Bihar",
+      "avg_weight_kg": 280,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle purnea": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Humid Gangetic plains",
+      "origin": "Purnea, Bihar",
+      "feed": "Paddy straw, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose smallholder cattle in east Bihar",
+      "avg_weight_kg": 280,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle poda thurpu": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Nalgonda, Telangana",
+      "feed": "Grazing, sorghum stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught cattle with distinctive white-spotted face",
+      "avg_weight_kg": 280,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "poda_thurpu": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Nalgonda, Telangana",
+      "feed": "Grazing, sorghum stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught cattle with distinctive white-spotted face",
+      "avg_weight_kg": 280,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle_poda_thurpu": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Nalgonda, Telangana",
+      "feed": "Grazing, sorghum stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught cattle with distinctive white-spotted face",
+      "avg_weight_kg": 280,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "poda thurpu": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Nalgonda, Telangana",
+      "feed": "Grazing, sorghum stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught cattle with distinctive white-spotted face",
+      "avg_weight_kg": 280,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "konkan_kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Konkan coast, Maharashtra",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hardy cattle for high-rainfall coastal strips",
+      "avg_weight_kg": 200,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "konkan kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Konkan coast, Maharashtra",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hardy cattle for high-rainfall coastal strips",
+      "avg_weight_kg": 200,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle_konkan_kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Konkan coast, Maharashtra",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hardy cattle for high-rainfall coastal strips",
+      "avg_weight_kg": 200,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle konkan kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Konkan coast, Maharashtra",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hardy cattle for high-rainfall coastal strips",
+      "avg_weight_kg": 200,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "himachali_pahari": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Himachal Pradesh",
+      "feed": "Hill grazing, fodder trees, straw",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle for steep terrain and cold winters",
+      "avg_weight_kg": 180,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "himachali pahari": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Himachal Pradesh",
+      "feed": "Hill grazing, fodder trees, straw",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle for steep terrain and cold winters",
+      "avg_weight_kg": 180,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle himachali pahari": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Himachal Pradesh",
+      "feed": "Hill grazing, fodder trees, straw",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle for steep terrain and cold winters",
+      "avg_weight_kg": 180,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle_himachali_pahari": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Himachal Pradesh",
+      "feed": "Hill grazing, fodder trees, straw",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle for steep terrain and cold winters",
+      "avg_weight_kg": 180,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "dagri": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Dahod, Gujarat",
+      "feed": "Grazing, maize stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Light, agile draught cattle for tribal Gujarat",
+      "avg_weight_kg": 300,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle dagri": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Dahod, Gujarat",
+      "feed": "Grazing, maize stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Light, agile draught cattle for tribal Gujarat",
+      "avg_weight_kg": 300,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle_dagri": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Dahod, Gujarat",
+      "feed": "Grazing, maize stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Light, agile draught cattle for tribal Gujarat",
+      "avg_weight_kg": 300,
+      "lactation_days": 220,
+      "species": "Cattle"
+    },
+    "cattle_khariar": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Nuapada, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Compact draught cattle for western Odisha",
+      "avg_weight_kg": 240,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "khariar": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Nuapada, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Compact draught cattle for western Odisha",
+      "avg_weight_kg": 240,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle khariar": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Nuapada, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Compact draught cattle for western Odisha",
+      "avg_weight_kg": 240,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "nari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Arid",
+      "origin": "Sirohi / Pali, Rajasthan",
+      "feed": "Desert grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose desert cattle",
+      "avg_weight_kg": 320,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle_nari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Arid",
+      "origin": "Sirohi / Pali, Rajasthan",
+      "feed": "Desert grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose desert cattle",
+      "avg_weight_kg": 320,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "cattle nari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Arid",
+      "origin": "Sirohi / Pali, Rajasthan",
+      "feed": "Desert grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose desert cattle",
+      "avg_weight_kg": 320,
+      "lactation_days": 240,
+      "species": "Cattle"
+    },
+    "shweta_kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Goa",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small white coastal cattle; low input needs",
+      "avg_weight_kg": 200,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle_shweta_kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Goa",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small white coastal cattle; low input needs",
+      "avg_weight_kg": 200,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "cattle shweta kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Goa",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small white coastal cattle; low input needs",
+      "avg_weight_kg": 200,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "shweta kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Goa",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small white coastal cattle; low input needs",
+      "avg_weight_kg": 200,
+      "lactation_days": 210,
+      "species": "Cattle"
+    },
+    "thutho": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Cold humid hills",
+      "origin": "Nagaland",
+      "feed": "Forest grazing, crop residues",
+      "disease_risks": [
+        "FMD",
+        "Parasites"
+      ],
+      "best_for": "Hardy hill cattle kept by smallholders in the north-east",
+      "avg_weight_kg": 200,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle_thutho": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Cold humid hills",
+      "origin": "Nagaland",
+      "feed": "Forest grazing, crop residues",
+      "disease_risks": [
+        "FMD",
+        "Parasites"
+      ],
+      "best_for": "Hardy hill cattle kept by smallholders in the north-east",
+      "avg_weight_kg": 200,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle thutho": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Cold humid hills",
+      "origin": "Nagaland",
+      "feed": "Forest grazing, crop residues",
+      "disease_risks": [
+        "FMD",
+        "Parasites"
+      ],
+      "best_for": "Hardy hill cattle kept by smallholders in the north-east",
+      "avg_weight_kg": 200,
+      "lactation_days": 200,
+      "species": "Cattle"
+    },
+    "cattle_frieswal": {
+      "milk_yield": "15-20 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Holstein Friesian x Sahiwal), developed in India",
+      "feed": "Balanced concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "FMD"
+      ],
+      "best_for": "High-yield crossbred dairy with partial heat tolerance",
+      "avg_weight_kg": 470,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "frieswal": {
+      "milk_yield": "15-20 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Holstein Friesian x Sahiwal), developed in India",
+      "feed": "Balanced concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "FMD"
+      ],
+      "best_for": "High-yield crossbred dairy with partial heat tolerance",
+      "avg_weight_kg": 470,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "cattle frieswal": {
+      "milk_yield": "15-20 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Holstein Friesian x Sahiwal), developed in India",
+      "feed": "Balanced concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "FMD"
+      ],
+      "best_for": "High-yield crossbred dairy with partial heat tolerance",
+      "avg_weight_kg": 470,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "karan swiss": {
+      "milk_yield": "14-18 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Brown Swiss x Sahiwal/Red Sindhi), NDRI Karnal",
+      "feed": "Concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever"
+      ],
+      "best_for": "Crossbred dairy with good persistency",
+      "avg_weight_kg": 450,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "cattle_karan_swiss": {
+      "milk_yield": "14-18 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Brown Swiss x Sahiwal/Red Sindhi), NDRI Karnal",
+      "feed": "Concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever"
+      ],
+      "best_for": "Crossbred dairy with good persistency",
+      "avg_weight_kg": 450,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "karan_swiss": {
+      "milk_yield": "14-18 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Brown Swiss x Sahiwal/Red Sindhi), NDRI Karnal",
+      "feed": "Concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever"
+      ],
+      "best_for": "Crossbred dairy with good persistency",
+      "avg_weight_kg": 450,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "cattle karan swiss": {
+      "milk_yield": "14-18 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Brown Swiss x Sahiwal/Red Sindhi), NDRI Karnal",
+      "feed": "Concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever"
+      ],
+      "best_for": "Crossbred dairy with good persistency",
+      "avg_weight_kg": 450,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "holstein": {
+      "milk_yield": "25-35 litres/day",
+      "climate": "Temperate, cooler regions",
+      "origin": "Netherlands / Germany",
+      "feed": "High-energy concentrate, maize silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "Ketosis"
+      ],
+      "best_for": "Maximum milk volume where cooling is available",
+      "avg_weight_kg": 680,
+      "lactation_days": 305,
+      "species": "Cattle"
+    },
+    "cattle_holstein": {
+      "milk_yield": "25-35 litres/day",
+      "climate": "Temperate, cooler regions",
+      "origin": "Netherlands / Germany",
+      "feed": "High-energy concentrate, maize silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "Ketosis"
+      ],
+      "best_for": "Maximum milk volume where cooling is available",
+      "avg_weight_kg": 680,
+      "lactation_days": 305,
+      "species": "Cattle"
+    },
+    "cattle holstein": {
+      "milk_yield": "25-35 litres/day",
+      "climate": "Temperate, cooler regions",
+      "origin": "Netherlands / Germany",
+      "feed": "High-energy concentrate, maize silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "Ketosis"
+      ],
+      "best_for": "Maximum milk volume where cooling is available",
+      "avg_weight_kg": 680,
+      "lactation_days": 305,
+      "species": "Cattle"
+    },
+    "cattle_jersey": {
+      "milk_yield": "12-20 litres/day",
+      "climate": "Temperate to warm",
+      "origin": "Jersey, Channel Islands",
+      "feed": "Balanced concentrate with green fodder",
+      "disease_risks": [
+        "Milk fever",
+        "Bloat",
+        "Mastitis"
+      ],
+      "best_for": "High-fat milk; smaller frame than Holstein",
+      "avg_weight_kg": 410,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "cattle jersey": {
+      "milk_yield": "12-20 litres/day",
+      "climate": "Temperate to warm",
+      "origin": "Jersey, Channel Islands",
+      "feed": "Balanced concentrate with green fodder",
+      "disease_risks": [
+        "Milk fever",
+        "Bloat",
+        "Mastitis"
+      ],
+      "best_for": "High-fat milk; smaller frame than Holstein",
+      "avg_weight_kg": 410,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "jersey": {
+      "milk_yield": "12-20 litres/day",
+      "climate": "Temperate to warm",
+      "origin": "Jersey, Channel Islands",
+      "feed": "Balanced concentrate with green fodder",
+      "disease_risks": [
+        "Milk fever",
+        "Bloat",
+        "Mastitis"
+      ],
+      "best_for": "High-fat milk; smaller frame than Holstein",
+      "avg_weight_kg": 410,
+      "lactation_days": 300,
+      "species": "Cattle"
+    },
+    "buffalo_murrah": {
+      "milk_yield": "15-25 litres/day",
+      "climate": "Hot, semi-arid to humid",
+      "origin": "Haryana / Punjab",
+      "feed": "Green fodder, dry fodder, concentrate mix",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Highest-yielding buffalo breed; very high fat milk",
+      "avg_weight_kg": 550,
+      "lactation_days": 300,
+      "species": "Buffalo"
+    },
+    "buffalo murrah": {
+      "milk_yield": "15-25 litres/day",
+      "climate": "Hot, semi-arid to humid",
+      "origin": "Haryana / Punjab",
+      "feed": "Green fodder, dry fodder, concentrate mix",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Highest-yielding buffalo breed; very high fat milk",
+      "avg_weight_kg": 550,
+      "lactation_days": 300,
+      "species": "Buffalo"
+    },
+    "murrah": {
+      "milk_yield": "15-25 litres/day",
+      "climate": "Hot, semi-arid to humid",
+      "origin": "Haryana / Punjab",
+      "feed": "Green fodder, dry fodder, concentrate mix",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Highest-yielding buffalo breed; very high fat milk",
+      "avg_weight_kg": 550,
+      "lactation_days": 300,
+      "species": "Buffalo"
+    },
+    "nili ravi": {
+      "milk_yield": "12-18 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Sutlej and Ravi valleys, Punjab",
+      "feed": "Berseem, maize fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "High-yield dairy buffalo; wall-eyes and white markings",
+      "avg_weight_kg": 550,
+      "lactation_days": 300,
+      "species": "Buffalo"
+    },
+    "nili_ravi": {
+      "milk_yield": "12-18 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Sutlej and Ravi valleys, Punjab",
+      "feed": "Berseem, maize fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "High-yield dairy buffalo; wall-eyes and white markings",
+      "avg_weight_kg": 550,
+      "lactation_days": 300,
+      "species": "Buffalo"
+    },
+    "buffalo nili ravi": {
+      "milk_yield": "12-18 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Sutlej and Ravi valleys, Punjab",
+      "feed": "Berseem, maize fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "High-yield dairy buffalo; wall-eyes and white markings",
+      "avg_weight_kg": 550,
+      "lactation_days": 300,
+      "species": "Buffalo"
+    },
+    "buffalo_nili_ravi": {
+      "milk_yield": "12-18 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Sutlej and Ravi valleys, Punjab",
+      "feed": "Berseem, maize fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "High-yield dairy buffalo; wall-eyes and white markings",
+      "avg_weight_kg": 550,
+      "lactation_days": 300,
+      "species": "Buffalo"
+    },
+    "buffalo jaffarabadi": {
+      "milk_yield": "10-16 litres/day",
+      "climate": "Hot, semi-arid coastal",
+      "origin": "Gir forest / Jafrabad, Gujarat",
+      "feed": "Green fodder, dry roughage, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Heaviest Indian buffalo; very rich milk",
+      "avg_weight_kg": 700,
+      "lactation_days": 290,
+      "species": "Buffalo"
+    },
+    "jaffarabadi": {
+      "milk_yield": "10-16 litres/day",
+      "climate": "Hot, semi-arid coastal",
+      "origin": "Gir forest / Jafrabad, Gujarat",
+      "feed": "Green fodder, dry roughage, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Heaviest Indian buffalo; very rich milk",
+      "avg_weight_kg": 700,
+      "lactation_days": 290,
+      "species": "Buffalo"
+    },
+    "buffalo_jaffarabadi": {
+      "milk_yield": "10-16 litres/day",
+      "climate": "Hot, semi-arid coastal",
+      "origin": "Gir forest / Jafrabad, Gujarat",
+      "feed": "Green fodder, dry roughage, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Heaviest Indian buffalo; very rich milk",
+      "avg_weight_kg": 700,
+      "lactation_days": 290,
+      "species": "Buffalo"
+    },
+    "mehsana": {
+      "milk_yield": "10-15 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Mehsana, Gujarat",
+      "feed": "Green fodder, cottonseed cake, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Reliable dairy buffalo with a long lactation",
+      "avg_weight_kg": 500,
+      "lactation_days": 300,
+      "species": "Buffalo"
+    },
+    "buffalo mehsana": {
+      "milk_yield": "10-15 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Mehsana, Gujarat",
+      "feed": "Green fodder, cottonseed cake, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Reliable dairy buffalo with a long lactation",
+      "avg_weight_kg": 500,
+      "lactation_days": 300,
+      "species": "Buffalo"
+    },
+    "buffalo_mehsana": {
+      "milk_yield": "10-15 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Mehsana, Gujarat",
+      "feed": "Green fodder, cottonseed cake, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Reliable dairy buffalo with a long lactation",
+      "avg_weight_kg": 500,
+      "lactation_days": 300,
+      "species": "Buffalo"
+    },
+    "surti": {
+      "milk_yield": "8-12 litres/day",
+      "climate": "Hot, humid",
+      "origin": "Surat / Kheda, Gujarat",
+      "feed": "Green fodder, dry fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Very high fat content, often above 7%",
+      "avg_weight_kg": 410,
+      "lactation_days": 290,
+      "species": "Buffalo"
+    },
+    "buffalo surti": {
+      "milk_yield": "8-12 litres/day",
+      "climate": "Hot, humid",
+      "origin": "Surat / Kheda, Gujarat",
+      "feed": "Green fodder, dry fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Very high fat content, often above 7%",
+      "avg_weight_kg": 410,
+      "lactation_days": 290,
+      "species": "Buffalo"
+    },
+    "buffalo_surti": {
+      "milk_yield": "8-12 litres/day",
+      "climate": "Hot, humid",
+      "origin": "Surat / Kheda, Gujarat",
+      "feed": "Green fodder, dry fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Very high fat content, often above 7%",
+      "avg_weight_kg": 410,
+      "lactation_days": 290,
+      "species": "Buffalo"
+    },
+    "buffalo banni": {
+      "milk_yield": "10-14 litres/day",
+      "climate": "Arid desert grassland",
+      "origin": "Banni grasslands, Kutch, Gujarat",
+      "feed": "Night grazing on saline grassland, minimal concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Tick fever"
+      ],
+      "best_for": "Dairy buffalo that thrives on desert grazing alone",
+      "avg_weight_kg": 475,
+      "lactation_days": 290,
+      "species": "Buffalo"
+    },
+    "buffalo_banni": {
+      "milk_yield": "10-14 litres/day",
+      "climate": "Arid desert grassland",
+      "origin": "Banni grasslands, Kutch, Gujarat",
+      "feed": "Night grazing on saline grassland, minimal concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Tick fever"
+      ],
+      "best_for": "Dairy buffalo that thrives on desert grazing alone",
+      "avg_weight_kg": 475,
+      "lactation_days": 290,
+      "species": "Buffalo"
+    },
+    "banni": {
+      "milk_yield": "10-14 litres/day",
+      "climate": "Arid desert grassland",
+      "origin": "Banni grasslands, Kutch, Gujarat",
+      "feed": "Night grazing on saline grassland, minimal concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Tick fever"
+      ],
+      "best_for": "Dairy buffalo that thrives on desert grazing alone",
+      "avg_weight_kg": 475,
+      "lactation_days": 290,
+      "species": "Buffalo"
+    },
+    "buffalo_bhadawari": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid ravines",
+      "origin": "Chambal ravines, UP / MP",
+      "feed": "Grazing on ravine scrub, crop residues",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Highest butterfat of any buffalo (often 8-13%); ghee making",
+      "avg_weight_kg": 400,
+      "lactation_days": 270,
+      "species": "Buffalo"
+    },
+    "bhadawari": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid ravines",
+      "origin": "Chambal ravines, UP / MP",
+      "feed": "Grazing on ravine scrub, crop residues",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Highest butterfat of any buffalo (often 8-13%); ghee making",
+      "avg_weight_kg": 400,
+      "lactation_days": 270,
+      "species": "Buffalo"
+    },
+    "buffalo bhadawari": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid ravines",
+      "origin": "Chambal ravines, UP / MP",
+      "feed": "Grazing on ravine scrub, crop residues",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Highest butterfat of any buffalo (often 8-13%); ghee making",
+      "avg_weight_kg": 400,
+      "lactation_days": 270,
+      "species": "Buffalo"
+    },
+    "buffalo nagpuri": {
+      "milk_yield": "4-7 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Vidarbha, Maharashtra",
+      "feed": "Sorghum stover, grazing, concentrate",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; long flat curved horns, good draught",
+      "avg_weight_kg": 430,
+      "lactation_days": 270,
+      "species": "Buffalo"
+    },
+    "nagpuri": {
+      "milk_yield": "4-7 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Vidarbha, Maharashtra",
+      "feed": "Sorghum stover, grazing, concentrate",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; long flat curved horns, good draught",
+      "avg_weight_kg": 430,
+      "lactation_days": 270,
+      "species": "Buffalo"
+    },
+    "buffalo_nagpuri": {
+      "milk_yield": "4-7 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Vidarbha, Maharashtra",
+      "feed": "Sorghum stover, grazing, concentrate",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; long flat curved horns, good draught",
+      "avg_weight_kg": 430,
+      "lactation_days": 270,
+      "species": "Buffalo"
+    },
+    "toda": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Cool high-altitude grassland",
+      "origin": "Nilgiri hills, Tamil Nadu",
+      "feed": "Free grazing on shola grassland",
+      "disease_risks": [
+        "Parasites",
+        "Foot rot"
+      ],
+      "best_for": "Semi-wild breed central to Toda pastoral culture",
+      "avg_weight_kg": 380,
+      "lactation_days": 230,
+      "species": "Buffalo"
+    },
+    "buffalo_toda": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Cool high-altitude grassland",
+      "origin": "Nilgiri hills, Tamil Nadu",
+      "feed": "Free grazing on shola grassland",
+      "disease_risks": [
+        "Parasites",
+        "Foot rot"
+      ],
+      "best_for": "Semi-wild breed central to Toda pastoral culture",
+      "avg_weight_kg": 380,
+      "lactation_days": 230,
+      "species": "Buffalo"
+    },
+    "buffalo toda": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Cool high-altitude grassland",
+      "origin": "Nilgiri hills, Tamil Nadu",
+      "feed": "Free grazing on shola grassland",
+      "disease_risks": [
+        "Parasites",
+        "Foot rot"
+      ],
+      "best_for": "Semi-wild breed central to Toda pastoral culture",
+      "avg_weight_kg": 380,
+      "lactation_days": 230,
+      "species": "Buffalo"
+    },
+    "buffalo pandharpuri": {
+      "milk_yield": "6-9 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Solapur, Maharashtra",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Distinctive long sword-like horns; hardy dairy buffalo",
+      "avg_weight_kg": 450,
+      "lactation_days": 280,
+      "species": "Buffalo"
+    },
+    "pandharpuri": {
+      "milk_yield": "6-9 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Solapur, Maharashtra",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Distinctive long sword-like horns; hardy dairy buffalo",
+      "avg_weight_kg": 450,
+      "lactation_days": 280,
+      "species": "Buffalo"
+    },
+    "buffalo_pandharpuri": {
+      "milk_yield": "6-9 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Solapur, Maharashtra",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Distinctive long sword-like horns; hardy dairy buffalo",
+      "avg_weight_kg": 450,
+      "lactation_days": 280,
+      "species": "Buffalo"
+    },
+    "buffalo_chilika": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Humid brackish coastal",
+      "origin": "Chilika lake, Odisha",
+      "feed": "Saline marsh grazing, paddy straw",
+      "disease_risks": [
+        "Parasites",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Tolerates brackish water and marshland grazing",
+      "avg_weight_kg": 350,
+      "lactation_days": 250,
+      "species": "Buffalo"
+    },
+    "buffalo chilika": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Humid brackish coastal",
+      "origin": "Chilika lake, Odisha",
+      "feed": "Saline marsh grazing, paddy straw",
+      "disease_risks": [
+        "Parasites",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Tolerates brackish water and marshland grazing",
+      "avg_weight_kg": 350,
+      "lactation_days": 250,
+      "species": "Buffalo"
+    },
+    "chilika": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Humid brackish coastal",
+      "origin": "Chilika lake, Odisha",
+      "feed": "Saline marsh grazing, paddy straw",
+      "disease_risks": [
+        "Parasites",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Tolerates brackish water and marshland grazing",
+      "avg_weight_kg": 350,
+      "lactation_days": 250,
+      "species": "Buffalo"
+    },
+    "buffalo_marathwadi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Marathwada, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose buffalo for dryland Marathwada",
+      "avg_weight_kg": 400,
+      "lactation_days": 260,
+      "species": "Buffalo"
+    },
+    "marathwadi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Marathwada, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose buffalo for dryland Marathwada",
+      "avg_weight_kg": 400,
+      "lactation_days": 260,
+      "species": "Buffalo"
+    },
+    "buffalo marathwadi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Marathwada, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose buffalo for dryland Marathwada",
+      "avg_weight_kg": 400,
+      "lactation_days": 260,
+      "species": "Buffalo"
+    },
+    "kalahandi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Kalahandi, Odisha",
+      "feed": "Forest grazing, paddy straw",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Draught and modest milk in tribal Odisha",
+      "avg_weight_kg": 380,
+      "lactation_days": 240,
+      "species": "Buffalo"
+    },
+    "buffalo_kalahandi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Kalahandi, Odisha",
+      "feed": "Forest grazing, paddy straw",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Draught and modest milk in tribal Odisha",
+      "avg_weight_kg": 380,
+      "lactation_days": 240,
+      "species": "Buffalo"
+    },
+    "buffalo kalahandi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Kalahandi, Odisha",
+      "feed": "Forest grazing, paddy straw",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Draught and modest milk in tribal Odisha",
+      "avg_weight_kg": 380,
+      "lactation_days": 240,
+      "species": "Buffalo"
+    },
+    "gojri": {
+      "milk_yield": "5-7 litres/day",
+      "climate": "Sub-tropical foothills",
+      "origin": "Shivalik foothills, Punjab / HP",
+      "feed": "Migratory grazing, green fodder",
+      "disease_risks": [
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Buffalo of the migratory Gujjar herders",
+      "avg_weight_kg": 420,
+      "lactation_days": 260,
+      "species": "Buffalo"
+    },
+    "buffalo gojri": {
+      "milk_yield": "5-7 litres/day",
+      "climate": "Sub-tropical foothills",
+      "origin": "Shivalik foothills, Punjab / HP",
+      "feed": "Migratory grazing, green fodder",
+      "disease_risks": [
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Buffalo of the migratory Gujjar herders",
+      "avg_weight_kg": 420,
+      "lactation_days": 260,
+      "species": "Buffalo"
+    },
+    "buffalo_gojri": {
+      "milk_yield": "5-7 litres/day",
+      "climate": "Sub-tropical foothills",
+      "origin": "Shivalik foothills, Punjab / HP",
+      "feed": "Migratory grazing, green fodder",
+      "disease_risks": [
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Buffalo of the migratory Gujjar herders",
+      "avg_weight_kg": 420,
+      "lactation_days": 260,
+      "species": "Buffalo"
+    },
+    "chhattisgarhi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Chhattisgarh",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Draught and household milk for smallholders",
+      "avg_weight_kg": 350,
+      "lactation_days": 240,
+      "species": "Buffalo"
+    },
+    "buffalo_chhattisgarhi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Chhattisgarh",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Draught and household milk for smallholders",
+      "avg_weight_kg": 350,
+      "lactation_days": 240,
+      "species": "Buffalo"
+    },
+    "buffalo chhattisgarhi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Chhattisgarh",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Draught and household milk for smallholders",
+      "avg_weight_kg": 350,
+      "lactation_days": 240,
+      "species": "Buffalo"
+    },
+    "buffalo bargur": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hilly forest",
+      "origin": "Bargur hills, Tamil Nadu",
+      "feed": "Forest grazing",
+      "disease_risks": [
+        "Parasites",
+        "Foot rot"
+      ],
+      "best_for": "Small hill buffalo reared in forest herds",
+      "avg_weight_kg": 320,
+      "lactation_days": 230,
+      "species": "Buffalo"
+    },
+    "buffalo_bargur": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hilly forest",
+      "origin": "Bargur hills, Tamil Nadu",
+      "feed": "Forest grazing",
+      "disease_risks": [
+        "Parasites",
+        "Foot rot"
+      ],
+      "best_for": "Small hill buffalo reared in forest herds",
+      "avg_weight_kg": 320,
+      "lactation_days": 230,
+      "species": "Buffalo"
+    },
+    "luitswamp": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, very humid",
+      "origin": "Brahmaputra valley, Assam",
+      "feed": "Marsh grazing, paddy straw",
+      "disease_risks": [
+        "Parasites",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Swamp buffalo used for ploughing wet paddy",
+      "avg_weight_kg": 350,
+      "lactation_days": 220,
+      "species": "Buffalo"
+    },
+    "buffalo_luitswamp": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, very humid",
+      "origin": "Brahmaputra valley, Assam",
+      "feed": "Marsh grazing, paddy straw",
+      "disease_risks": [
+        "Parasites",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Swamp buffalo used for ploughing wet paddy",
+      "avg_weight_kg": 350,
+      "lactation_days": 220,
+      "species": "Buffalo"
+    },
+    "buffalo luitswamp": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, very humid",
+      "origin": "Brahmaputra valley, Assam",
+      "feed": "Marsh grazing, paddy straw",
+      "disease_risks": [
+        "Parasites",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Swamp buffalo used for ploughing wet paddy",
+      "avg_weight_kg": 350,
+      "lactation_days": 220,
+      "species": "Buffalo"
+    },
+    "manda": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot upland",
+      "origin": "Koraput, Odisha",
+      "feed": "Hill grazing, crop residues",
+      "disease_risks": [
+        "Parasites",
+        "HS"
+      ],
+      "best_for": "Small draught buffalo of the Eastern Ghats",
+      "avg_weight_kg": 300,
+      "lactation_days": 220,
+      "species": "Buffalo"
+    },
+    "buffalo_manda": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot upland",
+      "origin": "Koraput, Odisha",
+      "feed": "Hill grazing, crop residues",
+      "disease_risks": [
+        "Parasites",
+        "HS"
+      ],
+      "best_for": "Small draught buffalo of the Eastern Ghats",
+      "avg_weight_kg": 300,
+      "lactation_days": 220,
+      "species": "Buffalo"
+    },
+    "buffalo manda": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot upland",
+      "origin": "Koraput, Odisha",
+      "feed": "Hill grazing, crop residues",
+      "disease_risks": [
+        "Parasites",
+        "HS"
+      ],
+      "best_for": "Small draught buffalo of the Eastern Ghats",
+      "avg_weight_kg": 300,
+      "lactation_days": 220,
+      "species": "Buffalo"
+    },
+    "godavari": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Humid coastal delta",
+      "origin": "Godavari delta, Andhra Pradesh",
+      "feed": "Paddy straw, green fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Delta dairy buffalo",
+      "avg_weight_kg": 400,
+      "lactation_days": 260,
+      "species": "Buffalo"
+    },
+    "buffalo godavari": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Humid coastal delta",
+      "origin": "Godavari delta, Andhra Pradesh",
+      "feed": "Paddy straw, green fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Delta dairy buffalo",
+      "avg_weight_kg": 400,
+      "lactation_days": 260,
+      "species": "Buffalo"
+    },
+    "buffalo_godavari": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Humid coastal delta",
+      "origin": "Godavari delta, Andhra Pradesh",
+      "feed": "Paddy straw, green fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Delta dairy buffalo",
+      "avg_weight_kg": 400,
+      "lactation_days": 260,
+      "species": "Buffalo"
+    },
+    "sambalpuri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Sambalpur, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Dual purpose buffalo for western Odisha",
+      "avg_weight_kg": 360,
+      "lactation_days": 240,
+      "species": "Buffalo"
+    },
+    "buffalo sambalpuri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Sambalpur, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Dual purpose buffalo for western Odisha",
+      "avg_weight_kg": 360,
+      "lactation_days": 240,
+      "species": "Buffalo"
+    },
+    "buffalo_sambalpuri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Sambalpur, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Dual purpose buffalo for western Odisha",
+      "avg_weight_kg": 360,
+      "lactation_days": 240,
+      "species": "Buffalo"
+    },
+    "buffalo south kanara": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Dakshina Kannada, Karnataka",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "Foot rot",
+        "Parasites"
+      ],
+      "best_for": "Coastal buffalo; also raced in traditional Kambala",
+      "avg_weight_kg": 330,
+      "lactation_days": 220,
+      "species": "Buffalo"
+    },
+    "south_kanara": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Dakshina Kannada, Karnataka",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "Foot rot",
+        "Parasites"
+      ],
+      "best_for": "Coastal buffalo; also raced in traditional Kambala",
+      "avg_weight_kg": 330,
+      "lactation_days": 220,
+      "species": "Buffalo"
+    },
+    "south kanara": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Dakshina Kannada, Karnataka",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "Foot rot",
+        "Parasites"
+      ],
+      "best_for": "Coastal buffalo; also raced in traditional Kambala",
+      "avg_weight_kg": 330,
+      "lactation_days": 220,
+      "species": "Buffalo"
+    },
+    "buffalo_south_kanara": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Dakshina Kannada, Karnataka",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "Foot rot",
+        "Parasites"
+      ],
+      "best_for": "Coastal buffalo; also raced in traditional Kambala",
+      "avg_weight_kg": 330,
+      "lactation_days": 220,
+      "species": "Buffalo"
+    }
+  },
+  "breed_info": {
+    "Cattle_Crossbreed": {
+      "milk_yield": "Varies by parent breeds and management",
+      "climate": "Depends on the cross; often selected for local adaptability",
+      "origin": "Mixed cattle lineage",
+      "feed": "Balanced green fodder, dry fodder, minerals, and concentrate based on milk yield",
+      "disease_risks": [
+        "Mastitis",
+        "FMD",
+        "Tick-borne disease",
+        "Heat stress"
+      ],
+      "best_for": "Combining local hardiness with improved milk productivity",
+      "avg_weight_kg": "varies",
+      "lactation_days": "varies"
+    },
+    "Cattle_Gir": {
+      "milk_yield": "10-15 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Saurashtra, Gujarat",
+      "feed": "Green fodder, dry roughage, cottonseed cake",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "Brucellosis"
+      ],
+      "best_for": "Heat-tolerant milk production; widely used for crossbreeding",
+      "avg_weight_kg": 385,
+      "lactation_days": 300
+    },
+    "Cattle_Red_Sindhi": {
+      "milk_yield": "6-10 litres/day",
+      "climate": "Very hot and dry",
+      "origin": "Sindh region; now across India",
+      "feed": "Dry fodder with minimal concentrate",
+      "disease_risks": [
+        "Tick fever",
+        "Theileriosis",
+        "FMD"
+      ],
+      "best_for": "Hardy dairy breed for harsh, low-input conditions",
+      "avg_weight_kg": 340,
+      "lactation_days": 270
+    },
+    "Cattle_Sahiwal": {
+      "milk_yield": "8-12 litres/day",
+      "climate": "Hot and humid",
+      "origin": "Punjab region",
+      "feed": "Wheat straw, green fodder, mustard cake",
+      "disease_risks": [
+        "Tick fever",
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Best indigenous dairy breed; strong heat tolerance",
+      "avg_weight_kg": 450,
+      "lactation_days": 280
+    },
+    "Cattle_Rathi": {
+      "milk_yield": "6-8 litres/day",
+      "climate": "Arid desert",
+      "origin": "Rajasthan",
+      "feed": "Desert grasses, guar, dry roughage",
+      "disease_risks": [
+        "Tick fever",
+        "FMD"
+      ],
+      "best_for": "Dairy in arid zones with scarce fodder",
+      "avg_weight_kg": 320,
+      "lactation_days": 280
+    },
+    "Cattle_Tharparkar": {
+      "milk_yield": "7-10 litres/day",
+      "climate": "Arid, drought-prone",
+      "origin": "Thar desert, Rajasthan",
+      "feed": "Sparse grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; exceptional drought tolerance",
+      "avg_weight_kg": 400,
+      "lactation_days": 290
+    },
+    "Cattle_Kankrej": {
+      "milk_yield": "5-8 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Kutch, Gujarat / Rajasthan",
+      "feed": "Green fodder, dry roughage, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; powerful draught animal with a fast gait",
+      "avg_weight_kg": 480,
+      "lactation_days": 290
+    },
+    "Cattle_Hariana": {
+      "milk_yield": "4-7 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Dual purpose; draught work and household milk",
+      "avg_weight_kg": 430,
+      "lactation_days": 270
+    },
+    "Cattle_Hansi": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Hansi, Hisar district, Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Local Hariana-type strain; dual purpose farm cattle",
+      "avg_weight_kg": 420,
+      "lactation_days": 265
+    },
+    "Cattle_Hissar": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid plains",
+      "origin": "Hisar, Haryana",
+      "feed": "Wheat straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Hariana-type strain selected around the Hisar farm herds",
+      "avg_weight_kg": 430,
+      "lactation_days": 270
+    },
+    "Cattle_Ongole": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, humid coastal",
+      "origin": "Prakasam district, Andhra Pradesh",
+      "feed": "Paddy straw, green fodder, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Black quarter"
+      ],
+      "best_for": "Heavy draught and beef-type frame; heat and tick resistant",
+      "avg_weight_kg": 500,
+      "lactation_days": 280
+    },
+    "Cattle_Krishna_Valley": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid black-soil tracts",
+      "origin": "Krishna river valley, Karnataka",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Heavy draught in deep black-cotton soil",
+      "avg_weight_kg": 500,
+      "lactation_days": 260
+    },
+    "Cattle_Deoni": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Semi-arid Deccan plateau",
+      "origin": "Latur, Maharashtra",
+      "feed": "Sorghum stover, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; steady milk with good draught ability",
+      "avg_weight_kg": 410,
+      "lactation_days": 280
+    },
+    "Cattle_Khillari": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, dry Deccan",
+      "origin": "Maharashtra / North Karnataka",
+      "feed": "Dry roughage, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast, powerful draught; low milk output",
+      "avg_weight_kg": 450,
+      "lactation_days": 240
+    },
+    "Cattle_Hallikar": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Dry southern plateau",
+      "origin": "Tumkur / Mysore, Karnataka",
+      "feed": "Grazing, ragi straw, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Premier draught breed; foundation of Amrit Mahal",
+      "avg_weight_kg": 340,
+      "lactation_days": 240
+    },
+    "Cattle_Amritmahal": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Dry southern plateau",
+      "origin": "Karnataka",
+      "feed": "Extensive grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast draught and cart work; very hardy",
+      "avg_weight_kg": 350,
+      "lactation_days": 210
+    },
+    "Cattle_Kangayam": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Kongu region, Tamil Nadu",
+      "feed": "Kolukattai grass, dry fodder, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Strong draught; well suited to dry-land farming",
+      "avg_weight_kg": 400,
+      "lactation_days": 250
+    },
+    "Cattle_Pulikulam": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Madurai / Sivaganga, Tamil Nadu",
+      "feed": "Free grazing on common land",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught and traditional jallikattu stock; reared in herds",
+      "avg_weight_kg": 300,
+      "lactation_days": 200
+    },
+    "Cattle_Umblachery": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Humid coastal delta",
+      "origin": "Nagapattinam, Tamil Nadu",
+      "feed": "Paddy straw, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Wet-land ploughing in marshy paddy fields",
+      "avg_weight_kg": 300,
+      "lactation_days": 230
+    },
+    "Cattle_Bargur": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hilly forest tracts",
+      "origin": "Bargur hills, Erode, Tamil Nadu",
+      "feed": "Forest grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Agile draught on hilly terrain; known for speed",
+      "avg_weight_kg": 300,
+      "lactation_days": 210
+    },
+    "Cattle_Vechur": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, humid tropical",
+      "origin": "Kottayam, Kerala",
+      "feed": "Green fodder, kitchen residues, grazing",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Smallest cattle breed in the world; very low feed needs",
+      "avg_weight_kg": 130,
+      "lactation_days": 240
+    },
+    "Cattle_Kasargod": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Kasaragod, Kerala",
+      "feed": "Grazing, green fodder, agricultural residues",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf backyard cattle; disease-resistant and low input",
+      "avg_weight_kg": 150,
+      "lactation_days": 220
+    },
+    "Cattle_Malnad_Gidda": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Western Ghats, Karnataka",
+      "feed": "Forest grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot",
+        "Tick fever"
+      ],
+      "best_for": "Dwarf hill breed; thrives in high-rainfall forest country",
+      "avg_weight_kg": 120,
+      "lactation_days": 220
+    },
+    "Cattle_Nagori": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Arid",
+      "origin": "Nagaur, Rajasthan",
+      "feed": "Dry fodder, guar, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast trotting draught bullocks",
+      "avg_weight_kg": 400,
+      "lactation_days": 230
+    },
+    "Cattle_Nimari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nimar, Madhya Pradesh",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; sturdy draught with moderate milk",
+      "avg_weight_kg": 400,
+      "lactation_days": 260
+    },
+    "Cattle_Dangi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Heavy rainfall, hilly",
+      "origin": "Ahmednagar / Nashik, Maharashtra",
+      "feed": "Grazing, green fodder, dry roughage",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Draught in heavy-rainfall hill country; oily coat sheds water",
+      "avg_weight_kg": 350,
+      "lactation_days": 250
+    },
+    "Cattle_Kenkatha": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Bundelkhand, UP / MP",
+      "feed": "Dry fodder, grazing on scrub",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small hardy draught for rocky Bundelkhand terrain",
+      "avg_weight_kg": 280,
+      "lactation_days": 220
+    },
+    "Cattle_Kenwariya": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Bundelkhand, Madhya Pradesh",
+      "feed": "Scrub grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Compact grey draught cattle; close kin of the Kenkatha",
+      "avg_weight_kg": 290,
+      "lactation_days": 210
+    },
+    "Cattle_Kherigarh": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Sub-humid plains",
+      "origin": "Kheri, Uttar Pradesh",
+      "feed": "Grazing, paddy and wheat straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Active light draught; largely grazed on forest margins",
+      "avg_weight_kg": 300,
+      "lactation_days": 210
+    },
+    "Cattle_Alambadi": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Dry hilly forest",
+      "origin": "Dharmapuri, Tamil Nadu",
+      "feed": "Forest grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Hardy draught; a threatened breed with small numbers left",
+      "avg_weight_kg": 300,
+      "lactation_days": 200
+    },
+    "Cattle_Poda_Thirupu": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Nalgonda / Suryapet, Telangana",
+      "feed": "Grazing, paddy straw, concentrate",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose; distinctive white-spotted red coat",
+      "avg_weight_kg": 340,
+      "lactation_days": 230
+    },
+    "Cattle_Bhelahi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Bhelahi tract, Chhattisgarh",
+      "feed": "Scrub grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Hardy small draught cattle for smallholders",
+      "avg_weight_kg": 280,
+      "lactation_days": 200
+    },
+    "Cattle_Ghumusari": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, humid",
+      "origin": "Ganjam, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small hardy draught cattle; white coat, compact frame",
+      "avg_weight_kg": 250,
+      "lactation_days": 210
+    },
+    "Cattle_Ayrshire": {
+      "milk_yield": "18-25 litres/day",
+      "climate": "Temperate; needs shade and cooling in Indian summers",
+      "origin": "Ayrshire, Scotland",
+      "feed": "High-energy ration, green fodder, mineral mix",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "Heat stress"
+      ],
+      "best_for": "Exotic dairy breed; used in crossbreeding, not heat hardy",
+      "avg_weight_kg": 550,
+      "lactation_days": 305
+    },
+    "Cattle_Gangatiri": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Sub-humid Gangetic plains",
+      "origin": "Eastern UP / Bihar",
+      "feed": "Paddy straw, green fodder, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Dual purpose along the Ganga belt",
+      "avg_weight_kg": 350,
+      "lactation_days": 260
+    },
+    "Cattle_Gaolao": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Wardha, Maharashtra / MP border",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Fast light draught for road and field work",
+      "avg_weight_kg": 340,
+      "lactation_days": 240
+    },
+    "Cattle_Mewati": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Mewat, Haryana / Rajasthan",
+      "feed": "Green fodder, dry roughage, concentrate",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; docile and good for heavy ploughing",
+      "avg_weight_kg": 420,
+      "lactation_days": 270
+    },
+    "Cattle_Red_Kandhari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid Deccan",
+      "origin": "Nanded, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy draught; uniform deep-red coat",
+      "avg_weight_kg": 400,
+      "lactation_days": 250
+    },
+    "Cattle_Punganur": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Chittoor, Andhra Pradesh",
+      "feed": "Minimal - very efficient converter of dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Mastitis"
+      ],
+      "best_for": "One of the smallest dairy breeds; extremely low feed needs",
+      "avg_weight_kg": 130,
+      "lactation_days": 220
+    },
+    "Cattle_Badri": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Uttarakhand hills",
+      "feed": "Hill grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle; milk noted for high fat",
+      "avg_weight_kg": 150,
+      "lactation_days": 220
+    },
+    "Cattle_Siri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Cold Himalayan",
+      "origin": "Sikkim / Darjeeling hills",
+      "feed": "Hill grazing, fodder trees",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Draught and milk in steep mountain terrain",
+      "avg_weight_kg": 300,
+      "lactation_days": 230
+    },
+    "Cattle_Ladakhi": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Cold high-altitude desert",
+      "origin": "Ladakh",
+      "feed": "Alfalfa, barley straw, limited grazing",
+      "disease_risks": [
+        "FMD",
+        "Respiratory infections"
+      ],
+      "best_for": "Survives extreme cold and thin air above 3000 m",
+      "avg_weight_kg": 200,
+      "lactation_days": 200
+    },
+    "Cattle_Lakhimi": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, very humid",
+      "origin": "Assam",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Small hardy cattle for the humid Brahmaputra valley",
+      "avg_weight_kg": 160,
+      "lactation_days": 210
+    },
+    "Cattle_Bachaur": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Sub-humid plains",
+      "origin": "Sitamarhi, Bihar",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught in the north Bihar plains",
+      "avg_weight_kg": 320,
+      "lactation_days": 220
+    },
+    "Cattle_Belahi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid foothills",
+      "origin": "Haryana / Chandigarh Shivalik foothills",
+      "feed": "Grazing, green fodder, straw",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose; migratory herds in the Shivalik belt",
+      "avg_weight_kg": 320,
+      "lactation_days": 240
+    },
+    "Cattle_Binjharpuri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, humid coastal",
+      "origin": "Jajpur, Odisha",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught and household milk in coastal Odisha",
+      "avg_weight_kg": 300,
+      "lactation_days": 230
+    },
+    "Cattle_Kosali": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Chhattisgarh plains",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Small draught cattle for smallholder paddy farms",
+      "avg_weight_kg": 220,
+      "lactation_days": 210
+    },
+    "Cattle_Malvi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Semi-arid plateau",
+      "origin": "Malwa, Madhya Pradesh",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Sturdy grey draught cattle for the Malwa plateau",
+      "avg_weight_kg": 400,
+      "lactation_days": 230
+    },
+    "Cattle_Motu": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Hot, humid tribal uplands",
+      "origin": "Koraput, Odisha / AP border",
+      "feed": "Free grazing, crop residues",
+      "disease_risks": [
+        "FMD",
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Very hardy small draught cattle in tribal areas",
+      "avg_weight_kg": 220,
+      "lactation_days": 200
+    },
+    "Cattle_Ponwar": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Sub-humid terai",
+      "origin": "Pilibhit, Uttar Pradesh",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Agile light draught; alert temperament",
+      "avg_weight_kg": 280,
+      "lactation_days": 200
+    },
+    "Cattle_Purnea": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Humid Gangetic plains",
+      "origin": "Purnea, Bihar",
+      "feed": "Paddy straw, green fodder",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Dual purpose smallholder cattle in east Bihar",
+      "avg_weight_kg": 280,
+      "lactation_days": 220
+    },
+    "Cattle_Poda_Thurpu": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Nalgonda, Telangana",
+      "feed": "Grazing, sorghum stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Draught cattle with distinctive white-spotted face",
+      "avg_weight_kg": 280,
+      "lactation_days": 210
+    },
+    "Cattle_Konkan_Kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Konkan coast, Maharashtra",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hardy cattle for high-rainfall coastal strips",
+      "avg_weight_kg": 200,
+      "lactation_days": 210
+    },
+    "Cattle_Himachali_Pahari": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Cold mountain",
+      "origin": "Himachal Pradesh",
+      "feed": "Hill grazing, fodder trees, straw",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small hill cattle for steep terrain and cold winters",
+      "avg_weight_kg": 180,
+      "lactation_days": 220
+    },
+    "Cattle_Dagri": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Dahod, Gujarat",
+      "feed": "Grazing, maize stover",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Light, agile draught cattle for tribal Gujarat",
+      "avg_weight_kg": 300,
+      "lactation_days": 220
+    },
+    "Cattle_Khariar": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Nuapada, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "FMD",
+        "HS"
+      ],
+      "best_for": "Compact draught cattle for western Odisha",
+      "avg_weight_kg": 240,
+      "lactation_days": 210
+    },
+    "Cattle_Nari": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Arid",
+      "origin": "Sirohi / Pali, Rajasthan",
+      "feed": "Desert grazing, dry fodder",
+      "disease_risks": [
+        "FMD",
+        "Tick fever"
+      ],
+      "best_for": "Dual purpose desert cattle",
+      "avg_weight_kg": 320,
+      "lactation_days": 240
+    },
+    "Cattle_Shweta_Kapila": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Humid coastal",
+      "origin": "Goa",
+      "feed": "Grazing, green fodder",
+      "disease_risks": [
+        "FMD",
+        "Foot rot"
+      ],
+      "best_for": "Small white coastal cattle; low input needs",
+      "avg_weight_kg": 200,
+      "lactation_days": 210
+    },
+    "Cattle_Thutho": {
+      "milk_yield": "1-2 litres/day",
+      "climate": "Cold humid hills",
+      "origin": "Nagaland",
+      "feed": "Forest grazing, crop residues",
+      "disease_risks": [
+        "FMD",
+        "Parasites"
+      ],
+      "best_for": "Hardy hill cattle kept by smallholders in the north-east",
+      "avg_weight_kg": 200,
+      "lactation_days": 200
+    },
+    "Cattle_Frieswal": {
+      "milk_yield": "15-20 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Holstein Friesian x Sahiwal), developed in India",
+      "feed": "Balanced concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "FMD"
+      ],
+      "best_for": "High-yield crossbred dairy with partial heat tolerance",
+      "avg_weight_kg": 470,
+      "lactation_days": 300
+    },
+    "Cattle_Karan_Swiss": {
+      "milk_yield": "14-18 litres/day",
+      "climate": "Temperate to sub-tropical",
+      "origin": "Crossbred (Brown Swiss x Sahiwal/Red Sindhi), NDRI Karnal",
+      "feed": "Concentrate, green fodder, silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever"
+      ],
+      "best_for": "Crossbred dairy with good persistency",
+      "avg_weight_kg": 450,
+      "lactation_days": 300
+    },
+    "Cattle_Holstein": {
+      "milk_yield": "25-35 litres/day",
+      "climate": "Temperate, cooler regions",
+      "origin": "Netherlands / Germany",
+      "feed": "High-energy concentrate, maize silage",
+      "disease_risks": [
+        "Mastitis",
+        "Milk fever",
+        "Ketosis"
+      ],
+      "best_for": "Maximum milk volume where cooling is available",
+      "avg_weight_kg": 680,
+      "lactation_days": 305
+    },
+    "Cattle_Jersey": {
+      "milk_yield": "12-20 litres/day",
+      "climate": "Temperate to warm",
+      "origin": "Jersey, Channel Islands",
+      "feed": "Balanced concentrate with green fodder",
+      "disease_risks": [
+        "Milk fever",
+        "Bloat",
+        "Mastitis"
+      ],
+      "best_for": "High-fat milk; smaller frame than Holstein",
+      "avg_weight_kg": 410,
+      "lactation_days": 300
+    },
+    "Buffalo_Murrah": {
+      "milk_yield": "15-25 litres/day",
+      "climate": "Hot, semi-arid to humid",
+      "origin": "Haryana / Punjab",
+      "feed": "Green fodder, dry fodder, concentrate mix",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Highest-yielding buffalo breed; very high fat milk",
+      "avg_weight_kg": 550,
+      "lactation_days": 300
+    },
+    "Buffalo_Nili_Ravi": {
+      "milk_yield": "12-18 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Sutlej and Ravi valleys, Punjab",
+      "feed": "Berseem, maize fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "High-yield dairy buffalo; wall-eyes and white markings",
+      "avg_weight_kg": 550,
+      "lactation_days": 300
+    },
+    "Buffalo_Jaffarabadi": {
+      "milk_yield": "10-16 litres/day",
+      "climate": "Hot, semi-arid coastal",
+      "origin": "Gir forest / Jafrabad, Gujarat",
+      "feed": "Green fodder, dry roughage, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Heaviest Indian buffalo; very rich milk",
+      "avg_weight_kg": 700,
+      "lactation_days": 290
+    },
+    "Buffalo_Mehsana": {
+      "milk_yield": "10-15 litres/day",
+      "climate": "Hot, semi-arid",
+      "origin": "Mehsana, Gujarat",
+      "feed": "Green fodder, cottonseed cake, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Reliable dairy buffalo with a long lactation",
+      "avg_weight_kg": 500,
+      "lactation_days": 300
+    },
+    "Buffalo_Surti": {
+      "milk_yield": "8-12 litres/day",
+      "climate": "Hot, humid",
+      "origin": "Surat / Kheda, Gujarat",
+      "feed": "Green fodder, dry fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Very high fat content, often above 7%",
+      "avg_weight_kg": 410,
+      "lactation_days": 290
+    },
+    "Buffalo_Banni": {
+      "milk_yield": "10-14 litres/day",
+      "climate": "Arid desert grassland",
+      "origin": "Banni grasslands, Kutch, Gujarat",
+      "feed": "Night grazing on saline grassland, minimal concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS",
+        "Tick fever"
+      ],
+      "best_for": "Dairy buffalo that thrives on desert grazing alone",
+      "avg_weight_kg": 475,
+      "lactation_days": 290
+    },
+    "Buffalo_Bhadawari": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Hot, semi-arid ravines",
+      "origin": "Chambal ravines, UP / MP",
+      "feed": "Grazing on ravine scrub, crop residues",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Highest butterfat of any buffalo (often 8-13%); ghee making",
+      "avg_weight_kg": 400,
+      "lactation_days": 270
+    },
+    "Buffalo_Nagpuri": {
+      "milk_yield": "4-7 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Vidarbha, Maharashtra",
+      "feed": "Sorghum stover, grazing, concentrate",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose; long flat curved horns, good draught",
+      "avg_weight_kg": 430,
+      "lactation_days": 270
+    },
+    "Buffalo_Toda": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Cool high-altitude grassland",
+      "origin": "Nilgiri hills, Tamil Nadu",
+      "feed": "Free grazing on shola grassland",
+      "disease_risks": [
+        "Parasites",
+        "Foot rot"
+      ],
+      "best_for": "Semi-wild breed central to Toda pastoral culture",
+      "avg_weight_kg": 380,
+      "lactation_days": 230
+    },
+    "Buffalo_Pandharpuri": {
+      "milk_yield": "6-9 litres/day",
+      "climate": "Hot, dry",
+      "origin": "Solapur, Maharashtra",
+      "feed": "Sorghum stover, green fodder",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Distinctive long sword-like horns; hardy dairy buffalo",
+      "avg_weight_kg": 450,
+      "lactation_days": 280
+    },
+    "Buffalo_Chilika": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Humid brackish coastal",
+      "origin": "Chilika lake, Odisha",
+      "feed": "Saline marsh grazing, paddy straw",
+      "disease_risks": [
+        "Parasites",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Tolerates brackish water and marshland grazing",
+      "avg_weight_kg": 350,
+      "lactation_days": 250
+    },
+    "Buffalo_Marathwadi": {
+      "milk_yield": "3-5 litres/day",
+      "climate": "Semi-arid",
+      "origin": "Marathwada, Maharashtra",
+      "feed": "Sorghum stover, grazing",
+      "disease_risks": [
+        "HS",
+        "Mastitis"
+      ],
+      "best_for": "Dual purpose buffalo for dryland Marathwada",
+      "avg_weight_kg": 400,
+      "lactation_days": 260
+    },
+    "Buffalo_Kalahandi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Kalahandi, Odisha",
+      "feed": "Forest grazing, paddy straw",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Draught and modest milk in tribal Odisha",
+      "avg_weight_kg": 380,
+      "lactation_days": 240
+    },
+    "Buffalo_Gojri": {
+      "milk_yield": "5-7 litres/day",
+      "climate": "Sub-tropical foothills",
+      "origin": "Shivalik foothills, Punjab / HP",
+      "feed": "Migratory grazing, green fodder",
+      "disease_risks": [
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Buffalo of the migratory Gujjar herders",
+      "avg_weight_kg": 420,
+      "lactation_days": 260
+    },
+    "Buffalo_Chhattisgarhi": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Chhattisgarh",
+      "feed": "Paddy straw, grazing",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Draught and household milk for smallholders",
+      "avg_weight_kg": 350,
+      "lactation_days": 240
+    },
+    "Buffalo_Bargur": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hilly forest",
+      "origin": "Bargur hills, Tamil Nadu",
+      "feed": "Forest grazing",
+      "disease_risks": [
+        "Parasites",
+        "Foot rot"
+      ],
+      "best_for": "Small hill buffalo reared in forest herds",
+      "avg_weight_kg": 320,
+      "lactation_days": 230
+    },
+    "Buffalo_Luitswamp": {
+      "milk_yield": "1-3 litres/day",
+      "climate": "Hot, very humid",
+      "origin": "Brahmaputra valley, Assam",
+      "feed": "Marsh grazing, paddy straw",
+      "disease_risks": [
+        "Parasites",
+        "HS",
+        "Foot rot"
+      ],
+      "best_for": "Swamp buffalo used for ploughing wet paddy",
+      "avg_weight_kg": 350,
+      "lactation_days": 220
+    },
+    "Buffalo_Manda": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Hot upland",
+      "origin": "Koraput, Odisha",
+      "feed": "Hill grazing, crop residues",
+      "disease_risks": [
+        "Parasites",
+        "HS"
+      ],
+      "best_for": "Small draught buffalo of the Eastern Ghats",
+      "avg_weight_kg": 300,
+      "lactation_days": 220
+    },
+    "Buffalo_Godavari": {
+      "milk_yield": "4-6 litres/day",
+      "climate": "Humid coastal delta",
+      "origin": "Godavari delta, Andhra Pradesh",
+      "feed": "Paddy straw, green fodder, concentrate",
+      "disease_risks": [
+        "Mastitis",
+        "HS"
+      ],
+      "best_for": "Delta dairy buffalo",
+      "avg_weight_kg": 400,
+      "lactation_days": 260
+    },
+    "Buffalo_Sambalpuri": {
+      "milk_yield": "2-4 litres/day",
+      "climate": "Hot, sub-humid",
+      "origin": "Sambalpur, Odisha",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "HS",
+        "Parasites"
+      ],
+      "best_for": "Dual purpose buffalo for western Odisha",
+      "avg_weight_kg": 360,
+      "lactation_days": 240
+    },
+    "Buffalo_South_Kanara": {
+      "milk_yield": "2-3 litres/day",
+      "climate": "Heavy rainfall coastal",
+      "origin": "Dakshina Kannada, Karnataka",
+      "feed": "Grazing, paddy straw",
+      "disease_risks": [
+        "Foot rot",
+        "Parasites"
+      ],
+      "best_for": "Coastal buffalo; also raced in traditional Kambala",
+      "avg_weight_kg": 330,
+      "lactation_days": 220
+    }
+  }
+}

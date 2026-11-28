@@ -1,0 +1,14 @@
+/* ════════════════════════════════════════════════════════════════
+   LivestockAI — stylesheet entry point.
+   Import order is load-bearing: tokens define the variables that every
+   later layer resolves against, base sets element defaults, then the
+   component layers override in increasing specificity.
+   ════════════════════════════════════════════════════════════════ */
+
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+@import "./styles/tokens.css";
+@import "./styles/base.css";
+@import "./styles/ui.css";
+@import "./styles/shell.css";
+@import "./styles/features.css";
