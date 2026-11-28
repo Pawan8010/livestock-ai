@@ -156,6 +156,14 @@ export const getAdminUsers = async () => {
 };
 
 /**
+ * Fetch training dataset manifest & per-breed image counts
+ */
+export const getDatasetSummary = async () => {
+  const response = await api.get("/api/dataset");
+  return response.data;
+};
+
+/**
  * Fetch breed-verified marketplace listings
  */
 export const getMarketplaceListings = async () => {

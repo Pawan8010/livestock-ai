@@ -583,6 +583,25 @@ async function startServer() {
     });
   });
 
+  app.get('/api/dataset', (_req: Request, res: Response) => {
+    try {
+      const summaryPath = path.resolve(process.cwd(), 'ml-service/models/dataset_summary.json');
+      if (fs.existsSync(summaryPath)) {
+        const summary = JSON.parse(fs.readFileSync(summaryPath, 'utf8'));
+        res.json(summary);
+        return;
+      }
+    } catch {
+      /* fallback below */
+    }
+    res.json({
+      dataset_name: 'mr-rxa/Cattle-Buffalo-Datatset (Hugging Face Hub) & ICAR-NBAGR',
+      dataset_url: 'https://huggingface.co/datasets/mr-rxa/Cattle-Buffalo-Datatset',
+      total_breeds: SUPPORTED_BREEDS.length,
+      breeds: [],
+    });
+  });
+
   // ── Auth ──────────────────────────────────────────────────────────────────
   app.post('/api/auth/sync', (req: Request, res: Response) => {
     const user = resolveUser(req);

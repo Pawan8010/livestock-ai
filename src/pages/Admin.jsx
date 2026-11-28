@@ -1,20 +1,27 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import { Navigate } from "react-router-dom";
-import { Activity, BarChart2, Inbox, ShieldAlert, Users } from "lucide-react";
+import { Activity, BarChart2, Database, Inbox, Search, ShieldAlert, Users } from "lucide-react";
 import { Cell, Pie, PieChart, ResponsiveContainer, Tooltip as RechartsTooltip } from "recharts";
 import AppShell from "../components/layout/AppShell";
 import PageHeader from "../components/layout/PageHeader";
 import { useAuth } from "../context/AuthContext";
-import { getAdminStats, getAdminUsers, subscribeRealtimeStream } from "../services/api";
+import {
+  getAdminStats,
+  getAdminUsers,
+  getDatasetSummary,
+  subscribeRealtimeStream,
+} from "../services/api";
 import { formatBreed } from "../utils/helpers";
 import {
   Alert,
   Avatar,
   Badge,
+  Button,
   Card,
   CardBody,
   CardHeader,
   EmptyState,
+  Input,
   Skeleton,
   Stat,
   Table,
@@ -42,6 +49,9 @@ export default function Admin() {
   const { currentUser } = useAuth();
   const [stats, setStats] = useState(null);
   const [users, setUsers] = useState([]);
+  const [dataset, setDataset] = useState(null);
+  const [breedQuery, setBreedQuery] = useState("");
+  const [speciesTab, setSpeciesTab] = useState("All");
   const [loading, setLoading] = useState(true);
   const [denied, setDenied] = useState(false);
 
@@ -49,11 +59,12 @@ export default function Admin() {
     let cancelled = false;
 
     const loadAdminData = () => {
-      Promise.all([getAdminStats(), getAdminUsers()])
-        .then(([statsData, usersData]) => {
+      Promise.all([getAdminStats(), getAdminUsers(), getDatasetSummary().catch(() => null)])
+        .then(([statsData, usersData, datasetData]) => {
           if (cancelled) return;
           setStats(statsData);
           setUsers(Array.isArray(usersData) ? usersData : []);
+          if (datasetData) setDataset(datasetData);
         })
         .catch((err) => {
           if (!cancelled && err?.response?.status === 403) setDenied(true);
@@ -74,6 +85,20 @@ export default function Admin() {
       unsubscribe();
     };
   }, []);
+
+  const filteredDatasetBreeds = useMemo(() => {
+    const list = dataset?.breeds || [];
+    const needle = breedQuery.trim().toLowerCase();
+    return list.filter((row) => {
+      if (speciesTab !== "All" && row.species !== speciesTab) return false;
+      if (!needle) return true;
+      return (
+        row.breed_name.toLowerCase().includes(needle) ||
+        row.class_name.toLowerCase().includes(needle) ||
+        (row.origin || "").toLowerCase().includes(needle)
+      );
+    });
+  }, [dataset, breedQuery, speciesTab]);
 
   if (!currentUser) return <Navigate to="/login" replace />;
 
@@ -116,12 +141,62 @@ export default function Admin() {
     },
   ];
 
+  const datasetColumns = [
+    {
+      key: "index",
+      header: "#",
+      width: "3.5rem",
+      render: (row) => <span className="text-xs text-mono text-muted">{row.index + 1}</span>,
+    },
+    {
+      key: "breed_name",
+      header: "Breed & Class ID",
+      render: (row) => (
+        <div>
+          <strong>{row.breed_name}</strong>
+          <div className="text-xs text-mono text-muted">{row.class_name}</div>
+        </div>
+      ),
+    },
+    {
+      key: "species",
+      header: "Species",
+      render: (row) => (
+        <Badge tone={row.species === "Buffalo" ? "info" : "brand"}>{row.species}</Badge>
+      ),
+    },
+    {
+      key: "origin",
+      header: "Native Origin",
+      render: (row) => <span className="text-sm">{row.origin}</span>,
+    },
+    {
+      key: "source_folder",
+      header: "Dataset Folder",
+      render: (row) => <span className="text-xs text-mono text-muted">{row.source_folder}</span>,
+    },
+    {
+      key: "splits",
+      header: "Train / Val / Test",
+      render: (row) => (
+        <span className="text-xs text-mono">
+          {row.train_images} / {row.val_images} / {row.test_images}
+        </span>
+      ),
+    },
+    {
+      key: "total_images",
+      header: "Total Images",
+      render: (row) => <Badge tone="success">{row.total_images}</Badge>,
+    },
+  ];
+
   return (
     <AppShell title="Admin">
       <PageHeader
         eyebrow="Administration"
-        title="System overview"
-        subtitle="Usage across every account. Roles are assigned server-side and never accepted from the client."
+        title="System & Training Dataset Overview"
+        subtitle="Usage across accounts plus the 84-breed PyTorch & Vision training dataset manifest (mr-rxa/Cattle-Buffalo-Datatset)."
       />
 
       {denied ? (
@@ -131,10 +206,17 @@ export default function Admin() {
         </Alert>
       ) : (
         <div className="stack stack--6">
-          <div className="grid grid--3">
+          <div className="grid grid--4">
             <Stat label="Registered users" count={stats?.total_users ?? 0} icon={Users} loading={loading} />
             <Stat label="Total predictions" count={stats?.total_predictions ?? 0} icon={BarChart2} loading={loading} />
-            <Stat label="Distinct breeds seen" count={pieData.length} icon={Activity} loading={loading} />
+            <Stat label="Trained breed classes" count={dataset?.total_breeds ?? 84} icon={Activity} loading={loading} />
+            <Stat
+              label="Dataset images"
+              count={dataset?.totals?.total ?? 7596}
+              icon={Database}
+              loading={loading}
+              deltaLabel="mr-rxa/Cattle-Buffalo-Datatset"
+            />
           </div>
 
           <div className="grid grid--2">
@@ -204,6 +286,55 @@ export default function Admin() {
             </Card>
           </div>
 
+          {dataset && (
+            <Card>
+              <CardHeader
+                title={`Training Dataset & 84-Breed Manifest (${dataset.dataset_repo_id})`}
+                subtitle={`Source: ${dataset.dataset_url} · Total: ${dataset.totals?.total?.toLocaleString()} deduplicated images (${dataset.totals?.train?.toLocaleString()} train / ${dataset.totals?.val?.toLocaleString()} val / ${dataset.totals?.test?.toLocaleString()} test) · Core 17-class checkpoint manifest: ${dataset.core_17_breed_checkpoint_manifest?.total} images`}
+              />
+              <CardBody>
+                <div className="stack stack--4">
+                  <div className="row row--between row--wrap" style={{ gap: "var(--space-3)" }}>
+                    <div className="row" style={{ gap: "var(--space-2)" }}>
+                      {["All", "Buffalo", "Cattle"].map((tab) => (
+                        <Button
+                          key={tab}
+                          size="sm"
+                          variant={speciesTab === tab ? "primary" : "secondary"}
+                          onClick={() => setSpeciesTab(tab)}
+                        >
+                          {tab} (
+                          {tab === "All"
+                            ? dataset.total_breeds
+                            : tab === "Buffalo"
+                              ? dataset.buffalo_breeds_count
+                              : dataset.cattle_breeds_count}
+                          )
+                        </Button>
+                      ))}
+                    </div>
+                    <div style={{ minWidth: "18rem" }}>
+                      <Input
+                        icon={Search}
+                        placeholder="Search breed or state in dataset…"
+                        value={breedQuery}
+                        onChange={(e) => setBreedQuery(e.target.value)}
+                        aria-label="Search dataset breeds"
+                      />
+                    </div>
+                  </div>
+
+                  <Table
+                    columns={datasetColumns}
+                    rows={filteredDatasetBreeds}
+                    keyField="class_name"
+                    empty={<EmptyState icon={Database} title="No matching breeds in dataset" />}
+                  />
+                </div>
+              </CardBody>
+            </Card>
+          )}
+
           <Card>
             <CardHeader title="Users" subtitle={`${users.length} accounts`} />
             <CardBody tight>
@@ -228,3 +359,4 @@ export default function Admin() {
     </AppShell>
   );
 }
+

@@ -19,13 +19,21 @@ const AUTH_TIMEOUT_MS = 8000;
 const getInitialLocalUser = () => {
   try {
     const raw = localStorage.getItem("livestock-demo-user");
-    if (raw) return JSON.parse(raw);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed?.email === "demo@livestock.ai" && !parsed.role) {
+        parsed.role = "admin";
+      } else if (parsed?.email === "demo@livestock.ai" && parsed.role === "farmer") {
+        parsed.role = "admin";
+      }
+      return parsed;
+    }
     if (localStorage.getItem("livestock-demo-logged-out") !== "true") {
       const seeded = {
         uid: "demo_user_123",
         email: "demo@livestock.ai",
         displayName: "Demo Farmer",
-        role: "farmer",
+        role: "admin",
         isDemo: true,
         authProvider: "demo",
       };
